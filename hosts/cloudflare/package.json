@@ -1,0 +1,18 @@
+{
+  "name": "siggy-host-cloudflare",
+  "private": true,
+  "description": "The Workers tools for hosts/cloudflare: the local runtime and deployment (wrangler). The Worker itself is Rust.",
+  "license": "MIT OR Apache-2.0",
+  "type": "module",
+  "packageManager": "pnpm@10.12.4",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.165.0"
+  }
+}

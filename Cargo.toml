@@ -1,0 +1,90 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/proto",
+    "crates/guard",
+    "crates/room",
+    "crates/room-pk",
+    "crates/passkey",
+    "crates/room-client",
+    "crates/admission",
+    "crates/admission-pow",
+    "crates/e2e",
+    "crates/binding",
+    "crates/relay-core",
+    "crates/client",
+    "crates/doorbell",
+    "hosts/standalone",
+    "hosts/cloudflare",
+    "dev/integration",
+    "dev/vectors",
+    "dev/model",
+    "dev/experiments",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/backkem/siggy"
+rust-version = "1.88"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+
+[workspace.dependencies]
+# internal
+siggy-proto = { path = "crates/proto" }
+siggy-guard = { path = "crates/guard" }
+siggy-room = { path = "crates/room" }
+siggy-room-pk = { path = "crates/room-pk" }
+siggy-passkey = { path = "crates/passkey" }
+siggy-room-client = { path = "crates/room-client" }
+siggy-admission = { path = "crates/admission" }
+siggy-admission-pow = { path = "crates/admission-pow" }
+siggy-e2e = { path = "crates/e2e" }
+siggy-binding = { path = "crates/binding" }
+siggy-relay-core = { path = "crates/relay-core" }
+siggy-client = { path = "crates/client" }
+siggy-doorbell = { path = "crates/doorbell" }
+siggy-host-standalone = { path = "hosts/standalone" }
+
+# crypto (RustCrypto digest-0.10 family)
+sha2 = { version = "0.10", default-features = false }
+hmac = { version = "0.12", default-features = false }
+hkdf = { version = "0.12", default-features = false }
+aes-gcm = { version = "0.10", default-features = false, features = ["aes", "alloc"] }
+ed25519-dalek = { version = "2.2", default-features = false, features = ["alloc", "zeroize"] }
+# Client only (siggy-e2e): the relay does no key agreement (spec §10.1, docs/implementation.md §3).
+x25519-dalek = { version = "2.0.1", default-features = false, features = ["zeroize", "static_secrets"] }
+rand_core = { version = "0.6", default-features = false }
+getrandom = { version = "0.2" }
+zeroize = { version = "1.8", default-features = false, features = ["alloc", "zeroize_derive"] }
+subtle = { version = "2.6", default-features = false }
+
+# encoding / util
+base64 = { version = "0.22", default-features = false, features = ["alloc"] }
+hex = "0.4"
+libm = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+bytes = "1"
+futures = "0.3"
+
+# runtime / network
+tokio = { version = "1", features = ["full"] }
+axum = { version = "0.8", features = ["ws"] }
+tokio-tungstenite = { version = "0.27", features = ["rustls-tls-webpki-roots"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+wtransport = { version = "0.7", features = ["self-signed", "dangerous-configuration"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+clap = { version = "4", features = ["derive", "env"] }
+
+# test
+proptest = "1"

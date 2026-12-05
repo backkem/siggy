@@ -1,0 +1,21 @@
+[package]
+name = "siggy-rendezvous-model"
+description = "A timing model of rendezvous: the presence schedule alone against the schedule with a doorbell (specs/doorbell.md)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "siggy-rendezvous-model"
+path = "src/main.rs"
+
+[dependencies]
+siggy-doorbell = { workspace = true }
+
+[dev-dependencies]
+siggy-client = { workspace = true }
+
+[lints]
+workspace = true

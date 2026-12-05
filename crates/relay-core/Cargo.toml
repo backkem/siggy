@@ -1,0 +1,26 @@
+[package]
+name = "siggy-relay-core"
+description = "Host-agnostic siggy relay pipeline and host ports (spec.md §6, §8, §11.6, §12, §15)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-guard = { workspace = true }
+siggy-room = { workspace = true }
+siggy-admission = { workspace = true }
+sha2 = { workspace = true }
+hmac = { workspace = true }
+zeroize = { workspace = true }
+
+[dev-dependencies]
+siggy-room-pk = { workspace = true }
+siggy-admission-pow = { workspace = true, features = ["solver"] }
+ed25519-dalek = { workspace = true, features = ["rand_core"] }
+rand_core = { workspace = true, features = ["getrandom"] }
+
+[lints]
+workspace = true

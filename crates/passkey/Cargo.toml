@@ -1,0 +1,32 @@
+[package]
+name = "siggy-passkey"
+description = "Keys from a passkey: pk rooms, peer keys and the signaling secret derived from a WebAuthn PRF root (specs/passkey-keys.md)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+# Inspection helpers for test vectors: the PRK and the `info` encodings
+# (`Root::prk`, `info`). Only dev-dependencies and the vector generator
+# enable it.
+test-vectors = []
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-e2e = { workspace = true }
+siggy-room-client = { workspace = true }
+hkdf = { workspace = true }
+sha2 = { workspace = true }
+zeroize = { workspace = true }
+
+[dev-dependencies]
+siggy-room = { workspace = true }
+siggy-room-pk = { workspace = true }
+proptest = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,55 @@
+[package]
+name = "siggy-client"
+description = "Rust client SDK for siggy: sans-IO rendezvous session, presence schedule, request signing, admission and relay transports"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+default = []
+# The async driver and `Client` (tokio timers). Enabled by both transports.
+driver = ["dep:tokio"]
+# HTTPS + WebSocket binding (specs/binding-https-ws.md): tokio-tungstenite + reqwest.
+ws = ["driver", "dep:siggy-binding", "dep:tokio-tungstenite", "dep:reqwest", "dep:rustls"]
+# WebTransport binding (specs/binding-webtransport.md): wtransport.
+webtransport = ["driver", "dep:siggy-binding", "dep:wtransport", "dep:rustls"]
+# Both transports.
+full = ["ws", "webtransport"]
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-e2e = { workspace = true }
+siggy-room = { workspace = true }
+siggy-room-client = { workspace = true }
+siggy-admission-pow = { workspace = true, features = ["solver"] }
+siggy-doorbell = { workspace = true }
+getrandom = { workspace = true }
+futures = { workspace = true }
+tracing = { workspace = true }
+
+siggy-binding = { workspace = true, optional = true }
+tokio = { workspace = true, optional = true }
+tokio-tungstenite = { workspace = true, optional = true }
+reqwest = { workspace = true, optional = true }
+wtransport = { workspace = true, optional = true }
+# Not in [workspace.dependencies]: builds the rustls client configuration for
+# custom root certificates on both transports (the `ring` provider, as elsewhere in the
+# workspace).
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"], optional = true }
+
+[target.'cfg(all(target_arch = "wasm32", target_os = "unknown"))'.dependencies]
+getrandom = { workspace = true, features = ["js"] }
+
+[dev-dependencies]
+# Deterministic inspection of sealed envelopes in the session tests.
+siggy-e2e = { workspace = true, features = ["insecure-test-vectors"] }
+siggy-relay-core = { workspace = true }
+siggy-admission = { workspace = true }
+siggy-room-pk = { workspace = true }
+proptest = { workspace = true }
+tokio = { workspace = true, features = ["test-util"] }
+
+[lints]
+workspace = true

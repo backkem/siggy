@@ -1,0 +1,559 @@
+[
+  {
+    "name": "params 1",
+    "kind": "params",
+    "bits": 1,
+    "encoding": "8101"
+  },
+  {
+    "name": "params 8",
+    "kind": "params",
+    "bits": 8,
+    "encoding": "8108"
+  },
+  {
+    "name": "params 10",
+    "kind": "params",
+    "bits": 10,
+    "encoding": "810a"
+  },
+  {
+    "name": "params 18",
+    "kind": "params",
+    "bits": 18,
+    "encoding": "8112"
+  },
+  {
+    "name": "params 22",
+    "kind": "params",
+    "bits": 22,
+    "encoding": "8116"
+  },
+  {
+    "name": "params 32",
+    "kind": "params",
+    "bits": 32,
+    "encoding": "811820"
+  },
+  {
+    "name": "params zero",
+    "kind": "params_invalid",
+    "encoding": "8100"
+  },
+  {
+    "name": "params 33",
+    "kind": "params_invalid",
+    "encoding": "811821"
+  },
+  {
+    "name": "params 256",
+    "kind": "params_invalid",
+    "encoding": "81190100"
+  },
+  {
+    "name": "params bare uint",
+    "kind": "params_invalid",
+    "encoding": "08"
+  },
+  {
+    "name": "params two fields",
+    "kind": "params_invalid",
+    "encoding": "820808"
+  },
+  {
+    "name": "params non-canonical uint",
+    "kind": "params_invalid",
+    "encoding": "811808"
+  },
+  {
+    "name": "params trailing byte",
+    "kind": "params_invalid",
+    "encoding": "810800"
+  },
+  {
+    "name": "connect solution 1",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 1,
+    "credential": "0000000000000004",
+    "hash": "159b0a3a174ca43d02b6864d1df1284f620367fdcd3fcb2100d633d6c5b4a423",
+    "leading_zero_bits": 3,
+    "valid": true
+  },
+  {
+    "name": "connect counter below solution 1",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 1,
+    "credential": "0000000000000003",
+    "hash": "c0de27e3bffce3a342cb7e9f9dc8fda0652eaae1377d5b78bf6aeac84d6b4526",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "connect solution on another request 1",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 1,
+    "credential": "0000000000000004",
+    "hash": "bd47a217657128f70bf4b768c3de0c0353de0e1f40788de491f26a6d6e9fe2de",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "connect solution one bit short 1",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 4,
+    "credential": "0000000000000004",
+    "hash": "159b0a3a174ca43d02b6864d1df1284f620367fdcd3fcb2100d633d6c5b4a423",
+    "leading_zero_bits": 3,
+    "valid": false
+  },
+  {
+    "name": "connect solution 4",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 4,
+    "credential": "000000000000000d",
+    "hash": "05d048768df2a54aa23c4a04b91d6fadd054a64970e6b8611cbe6dd687215300",
+    "leading_zero_bits": 5,
+    "valid": true
+  },
+  {
+    "name": "connect counter below solution 4",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 4,
+    "credential": "000000000000000c",
+    "hash": "72538ef6055164fa1159300cd646767e42c7b6782f37599def1ed7cb53c11387",
+    "leading_zero_bits": 1,
+    "valid": false
+  },
+  {
+    "name": "connect solution on another request 4",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 4,
+    "credential": "000000000000000d",
+    "hash": "fae041e395940e8eb713276358c65fad30506788506c9116a8376dd5579bba45",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "connect solution one bit short 4",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 6,
+    "credential": "000000000000000d",
+    "hash": "05d048768df2a54aa23c4a04b91d6fadd054a64970e6b8611cbe6dd687215300",
+    "leading_zero_bits": 5,
+    "valid": false
+  },
+  {
+    "name": "connect solution 8",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 8,
+    "credential": "00000000000000a0",
+    "hash": "00aa9c5015d5aa8713a92a25385d2d2c31b9fe3e82685423817d8ae31e349a9b",
+    "leading_zero_bits": 8,
+    "valid": true
+  },
+  {
+    "name": "connect counter below solution 8",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 8,
+    "credential": "000000000000009f",
+    "hash": "fa9301f15e76668707b06acd2d1ae171cc425f3e3a467283aa4d4bad676a94eb",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "connect solution on another request 8",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 8,
+    "credential": "00000000000000a0",
+    "hash": "2c921f1466f96c7ae5c3011ccca0b0cb11fbbd1f28f1af9e65cb9b65239e2c77",
+    "leading_zero_bits": 2,
+    "valid": false
+  },
+  {
+    "name": "connect solution one bit short 8",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 9,
+    "credential": "00000000000000a0",
+    "hash": "00aa9c5015d5aa8713a92a25385d2d2c31b9fe3e82685423817d8ae31e349a9b",
+    "leading_zero_bits": 8,
+    "valid": false
+  },
+  {
+    "name": "connect solution 10",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 10,
+    "credential": "0000000000000148",
+    "hash": "000f98ddf3e7f8ce4329938da5ea4910f5a9839c8bbffb5a7e5dd992dac9e652",
+    "leading_zero_bits": 12,
+    "valid": true
+  },
+  {
+    "name": "connect counter below solution 10",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 10,
+    "credential": "0000000000000147",
+    "hash": "f02ceab52c375f18f9463d41e127bdcf467b0a93368b483bce35e69eea9584f3",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "connect solution on another request 10",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 10,
+    "credential": "0000000000000148",
+    "hash": "87bda4adf90dc2b5ca9ba345e65ffabdf93c46c435b22a8b80656032af781c4d",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "connect solution one bit short 10",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 13,
+    "credential": "0000000000000148",
+    "hash": "000f98ddf3e7f8ce4329938da5ea4910f5a9839c8bbffb5a7e5dd992dac9e652",
+    "leading_zero_bits": 12,
+    "valid": false
+  },
+  {
+    "name": "connect solution 12",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 12,
+    "credential": "0000000000000148",
+    "hash": "000f98ddf3e7f8ce4329938da5ea4910f5a9839c8bbffb5a7e5dd992dac9e652",
+    "leading_zero_bits": 12,
+    "valid": true
+  },
+  {
+    "name": "connect counter below solution 12",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 12,
+    "credential": "0000000000000147",
+    "hash": "f02ceab52c375f18f9463d41e127bdcf467b0a93368b483bce35e69eea9584f3",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "connect solution on another request 12",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 12,
+    "credential": "0000000000000148",
+    "hash": "87bda4adf90dc2b5ca9ba345e65ffabdf93c46c435b22a8b80656032af781c4d",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "connect solution one bit short 12",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 13,
+    "credential": "0000000000000148",
+    "hash": "000f98ddf3e7f8ce4329938da5ea4910f5a9839c8bbffb5a7e5dd992dac9e652",
+    "leading_zero_bits": 12,
+    "valid": false
+  },
+  {
+    "name": "connect solution 16",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 16,
+    "credential": "000000000001c622",
+    "hash": "0000d5237cd96464bcd07070448da67f816985c7759dc6314bc9d181d21a7e97",
+    "leading_zero_bits": 16,
+    "valid": true
+  },
+  {
+    "name": "connect counter below solution 16",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 16,
+    "credential": "000000000001c621",
+    "hash": "08b85fdd89a138f42907eeb95c8464c996bdc014a25e1f1e0cbb8a98be6f1483",
+    "leading_zero_bits": 4,
+    "valid": false
+  },
+  {
+    "name": "connect solution on another request 16",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 16,
+    "credential": "000000000001c622",
+    "hash": "db1a88b8bce42fd0f15e0ee4954f37c61addae3e2e8aa159f222ac75afd026ef",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "connect solution one bit short 16",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 17,
+    "credential": "000000000001c622",
+    "hash": "0000d5237cd96464bcd07070448da67f816985c7759dc6314bc9d181d21a7e97",
+    "leading_zero_bits": 16,
+    "valid": false
+  },
+  {
+    "name": "send solution 1",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 1,
+    "credential": "0000000000000000",
+    "hash": "61630d18d8addf8fcc6ef9076e71809456efc3b6790f8c7ded41b33d780c4ec7",
+    "leading_zero_bits": 1,
+    "valid": true
+  },
+  {
+    "name": "send solution on another request 1",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 1,
+    "credential": "0000000000000000",
+    "hash": "c448d7bf5f7efa9b7460f171791de4cf699d829914bc41a2da47981df47b8e1a",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "send solution one bit short 1",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 2,
+    "credential": "0000000000000000",
+    "hash": "61630d18d8addf8fcc6ef9076e71809456efc3b6790f8c7ded41b33d780c4ec7",
+    "leading_zero_bits": 1,
+    "valid": false
+  },
+  {
+    "name": "send solution 4",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 4,
+    "credential": "000000000000000b",
+    "hash": "0e9e1ae1b8dfa12a7de16fbbc429f9ef6f56d242a6a4ab15d52778f286e069e1",
+    "leading_zero_bits": 4,
+    "valid": true
+  },
+  {
+    "name": "send counter below solution 4",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 4,
+    "credential": "000000000000000a",
+    "hash": "c59a59f4d08a67205edd9ba2c7ec2e2a7ee50389a7073e8990608a3e41f2b5c7",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "send solution on another request 4",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 4,
+    "credential": "000000000000000b",
+    "hash": "975b325cce83d95e84503a436b8948064d95a788ff7c7f3c7e8b28a3292066be",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "send solution one bit short 4",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 5,
+    "credential": "000000000000000b",
+    "hash": "0e9e1ae1b8dfa12a7de16fbbc429f9ef6f56d242a6a4ab15d52778f286e069e1",
+    "leading_zero_bits": 4,
+    "valid": false
+  },
+  {
+    "name": "send solution 8",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 8,
+    "credential": "00000000000001b4",
+    "hash": "00c48efda6391c5ebf9d63fabd9e3175d10251a30883a9beed7ae9bb8b287368",
+    "leading_zero_bits": 8,
+    "valid": true
+  },
+  {
+    "name": "send counter below solution 8",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 8,
+    "credential": "00000000000001b3",
+    "hash": "0327552eb3428a15c26b77530fa51ac2b7d92b0d9bba1f2fb49e819040d77a27",
+    "leading_zero_bits": 6,
+    "valid": false
+  },
+  {
+    "name": "send solution on another request 8",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 8,
+    "credential": "00000000000001b4",
+    "hash": "92d54d6de211778d2a1abc814bb76fc794d8259cbef6f035ac9bea0c8cb2491a",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "send solution one bit short 8",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 9,
+    "credential": "00000000000001b4",
+    "hash": "00c48efda6391c5ebf9d63fabd9e3175d10251a30883a9beed7ae9bb8b287368",
+    "leading_zero_bits": 8,
+    "valid": false
+  },
+  {
+    "name": "send solution 10",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 10,
+    "credential": "0000000000000292",
+    "hash": "001f35e6ab7465e26d7d421aa0bb18a552bc2f0c7806df7530cf4c9c5bd91e29",
+    "leading_zero_bits": 11,
+    "valid": true
+  },
+  {
+    "name": "send counter below solution 10",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 10,
+    "credential": "0000000000000291",
+    "hash": "fb658d060d1b0f0bd4b609a60c18ed7164b352c339892888fc5bdd452894b739",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "send solution on another request 10",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 10,
+    "credential": "0000000000000292",
+    "hash": "f2112201ceb09da59e8f7378071d2b952cb2a5fcad8e83431bf491ab34b82f3e",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "send solution one bit short 10",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 12,
+    "credential": "0000000000000292",
+    "hash": "001f35e6ab7465e26d7d421aa0bb18a552bc2f0c7806df7530cf4c9c5bd91e29",
+    "leading_zero_bits": 11,
+    "valid": false
+  },
+  {
+    "name": "send solution 12",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 12,
+    "credential": "0000000000000401",
+    "hash": "000112a759f06d2f0f438843646f5f2cfbe3a4755719c45568ba78d9ed8054c9",
+    "leading_zero_bits": 15,
+    "valid": true
+  },
+  {
+    "name": "send counter below solution 12",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 12,
+    "credential": "0000000000000400",
+    "hash": "0bc74f234573f1eaaffadeb683e5993d5a2d3fcf57e3cc8e83286a802de2cd38",
+    "leading_zero_bits": 4,
+    "valid": false
+  },
+  {
+    "name": "send solution on another request 12",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 12,
+    "credential": "0000000000000401",
+    "hash": "50f74f9c1541a881f1040f223abf780b20f41e1c36677921c4509cad80f78b7c",
+    "leading_zero_bits": 1,
+    "valid": false
+  },
+  {
+    "name": "send solution one bit short 12",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 16,
+    "credential": "0000000000000401",
+    "hash": "000112a759f06d2f0f438843646f5f2cfbe3a4755719c45568ba78d9ed8054c9",
+    "leading_zero_bits": 15,
+    "valid": false
+  },
+  {
+    "name": "send solution 16",
+    "kind": "solution",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 16,
+    "credential": "0000000000003625",
+    "hash": "000096b9e6fc297ac64bc1ea850ea3c99364510bb98ba56f45d39b81056b42d9",
+    "leading_zero_bits": 16,
+    "valid": true
+  },
+  {
+    "name": "send counter below solution 16",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 16,
+    "credential": "0000000000003624",
+    "hash": "943f7c2d556ab6b2ece89657fa0fcbe95b9519678118c4642d0cbe4242b63ac9",
+    "leading_zero_bits": 0,
+    "valid": false
+  },
+  {
+    "name": "send solution on another request 16",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050b0b1b2b3b4b5b6b7b8b9babbbcbdbebf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 16,
+    "credential": "0000000000003625",
+    "hash": "5ca1115da8db7d60e64296bdacaa3b18a7d5d1d01b66684101578e5a4a552f42",
+    "leading_zero_bits": 1,
+    "valid": false
+  },
+  {
+    "name": "send solution one bit short 16",
+    "kind": "near_miss",
+    "request_proof": "886973696767792d7265710164504f53546d2f76312f722f706b2f73656e641a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820ef8017b95b5a7bc1e46bbe4de380be9e39e99dd69de04992fadc2995ad9b287058208cc055a828d8091ddbdc2cc7f386911e53f6a89b242e26589c35a131263f706c",
+    "bits": 17,
+    "credential": "0000000000003625",
+    "hash": "000096b9e6fc297ac64bc1ea850ea3c99364510bb98ba56f45d39b81056b42d9",
+    "leading_zero_bits": 16,
+    "valid": false
+  },
+  {
+    "name": "difficulty 0",
+    "kind": "difficulty_invalid",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 0,
+    "credential": "0000000000000000",
+    "valid": false
+  },
+  {
+    "name": "difficulty 33",
+    "kind": "difficulty_invalid",
+    "request_proof": "886973696767792d7265710163474554702f76312f722f706b2f636f6e6e6563741a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5820e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85558206aa607aca174f8ef0737b0f46ef216d5187445d254a7449727d2542228658a56",
+    "bits": 33,
+    "credential": "0000000000000000",
+    "valid": false
+  }
+]

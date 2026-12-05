@@ -1,0 +1,42 @@
+# The siggy relay on Cloudflare Workers (specs/host-cloudflare.md).
+# The Worker is Rust, built by worker-build; see README.md.
+name = "siggy"
+main = "build/worker/shim.mjs"
+compatibility_date = "2026-11-01"
+
+[build]
+# Needs worker-build and wasm-bindgen-cli on PATH (README.md). wasm-opt is
+# off in Cargo.toml, so the build downloads nothing.
+command = "worker-build --release"
+watch_dir = "src"
+
+# One Durable Object per channel (host-cloudflare.md §3.2, §3.3). SQLite-backed
+# classes, which the Free plan requires; their storage is never written.
+[[durable_objects.bindings]]
+name = "SIGNAL_CHANNELS"
+class_name = "SignalChannel"
+
+[[durable_objects.bindings]]
+name = "DOORBELL_CHANNELS"
+class_name = "DoorbellChannel"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["SignalChannel", "DoorbellChannel"]
+
+# Policy (hosts/cloudflare/src/config.rs lists every variable and its
+# default). Proof of work is required as shipped: 16 bits on Connect and
+# Listen, 10 on Send and Ring (spec §21: a host without counters requires
+# pow). A private deployment sets both to "0". The secret K_CHANNEL is set
+# with `wrangler secret put K_CHANNEL`, or for local runs in .dev.vars, which
+# git ignores; the local tests set POW_BITS and SEND_POW_BITS there too.
+[vars]
+POW_BITS = "16"
+SEND_POW_BITS = "10"
+DOORBELL = "on"
+
+# No Workers Logs or Logpush: request headers carry the rooms' credentials
+# (host-cloudflare.md §6). A deployer who turns them on must exclude
+# Siggy-Auth and Sec-WebSocket-Protocol.
+[observability]
+enabled = false

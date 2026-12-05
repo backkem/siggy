@@ -1,0 +1,501 @@
+[
+  {
+    "name": "uint 0",
+    "value": {
+      "uint": "0"
+    },
+    "encoding": "00"
+  },
+  {
+    "name": "uint 1",
+    "value": {
+      "uint": "1"
+    },
+    "encoding": "01"
+  },
+  {
+    "name": "uint 23",
+    "value": {
+      "uint": "23"
+    },
+    "encoding": "17"
+  },
+  {
+    "name": "uint 24",
+    "value": {
+      "uint": "24"
+    },
+    "encoding": "1818"
+  },
+  {
+    "name": "uint 255",
+    "value": {
+      "uint": "255"
+    },
+    "encoding": "18ff"
+  },
+  {
+    "name": "uint 256",
+    "value": {
+      "uint": "256"
+    },
+    "encoding": "190100"
+  },
+  {
+    "name": "uint 65535",
+    "value": {
+      "uint": "65535"
+    },
+    "encoding": "19ffff"
+  },
+  {
+    "name": "uint 65536",
+    "value": {
+      "uint": "65536"
+    },
+    "encoding": "1a00010000"
+  },
+  {
+    "name": "uint 4294967295",
+    "value": {
+      "uint": "4294967295"
+    },
+    "encoding": "1affffffff"
+  },
+  {
+    "name": "uint 4294967296",
+    "value": {
+      "uint": "4294967296"
+    },
+    "encoding": "1b0000000100000000"
+  },
+  {
+    "name": "uint 18446744073709551615",
+    "value": {
+      "uint": "18446744073709551615"
+    },
+    "encoding": "1bffffffffffffffff"
+  },
+  {
+    "name": "bytes len 0",
+    "value": {
+      "bytes": ""
+    },
+    "encoding": "40"
+  },
+  {
+    "name": "bytes len 1",
+    "value": {
+      "bytes": "00"
+    },
+    "encoding": "4100"
+  },
+  {
+    "name": "bytes len 23",
+    "value": {
+      "bytes": "000102030405060708090a0b0c0d0e0f10111213141516"
+    },
+    "encoding": "57000102030405060708090a0b0c0d0e0f10111213141516"
+  },
+  {
+    "name": "bytes len 24",
+    "value": {
+      "bytes": "000102030405060708090a0b0c0d0e0f1011121314151617"
+    },
+    "encoding": "5818000102030405060708090a0b0c0d0e0f1011121314151617"
+  },
+  {
+    "name": "bytes len 255",
+    "value": {
+      "bytes": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfe"
+    },
+    "encoding": "58ff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfe"
+  },
+  {
+    "name": "bytes len 256",
+    "value": {
+      "bytes": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+    },
+    "encoding": "590100000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+  },
+  {
+    "name": "text empty",
+    "value": {
+      "text": ""
+    },
+    "encoding": "60"
+  },
+  {
+    "name": "text ascii",
+    "value": {
+      "text": "siggy-req"
+    },
+    "encoding": "6973696767792d726571"
+  },
+  {
+    "name": "text utf8",
+    "value": {
+      "text": "héllo ✓"
+    },
+    "encoding": "6a68c3a96c6c6f20e29c93"
+  },
+  {
+    "name": "text len 24",
+    "value": {
+      "text": "abcdefghijklmnopqrstuvwx"
+    },
+    "encoding": "78186162636465666768696a6b6c6d6e6f707172737475767778"
+  },
+  {
+    "name": "null",
+    "value": {
+      "null": null
+    },
+    "encoding": "f6"
+  },
+  {
+    "name": "array empty",
+    "value": {
+      "array": []
+    },
+    "encoding": "80"
+  },
+  {
+    "name": "array mixed",
+    "value": {
+      "array": [
+        {
+          "uint": "1"
+        },
+        {
+          "null": null
+        },
+        {
+          "bytes": "ff"
+        },
+        {
+          "text": "a"
+        }
+      ]
+    },
+    "encoding": "8401f641ff6161"
+  },
+  {
+    "name": "array nested",
+    "value": {
+      "array": [
+        {
+          "array": [
+            {
+              "array": []
+            }
+          ]
+        },
+        {
+          "uint": "1000"
+        }
+      ]
+    },
+    "encoding": "8281801903e8"
+  },
+  {
+    "name": "array len 24",
+    "value": {
+      "array": [
+        {
+          "uint": "0"
+        },
+        {
+          "uint": "1"
+        },
+        {
+          "uint": "2"
+        },
+        {
+          "uint": "3"
+        },
+        {
+          "uint": "4"
+        },
+        {
+          "uint": "5"
+        },
+        {
+          "uint": "6"
+        },
+        {
+          "uint": "7"
+        },
+        {
+          "uint": "8"
+        },
+        {
+          "uint": "9"
+        },
+        {
+          "uint": "10"
+        },
+        {
+          "uint": "11"
+        },
+        {
+          "uint": "12"
+        },
+        {
+          "uint": "13"
+        },
+        {
+          "uint": "14"
+        },
+        {
+          "uint": "15"
+        },
+        {
+          "uint": "16"
+        },
+        {
+          "uint": "17"
+        },
+        {
+          "uint": "18"
+        },
+        {
+          "uint": "19"
+        },
+        {
+          "uint": "20"
+        },
+        {
+          "uint": "21"
+        },
+        {
+          "uint": "22"
+        },
+        {
+          "uint": "23"
+        }
+      ]
+    },
+    "encoding": "9818000102030405060708090a0b0c0d0e0f1011121314151617"
+  },
+  {
+    "name": "RoomRef pk",
+    "value": {
+      "array": [
+        {
+          "text": "pk"
+        },
+        {
+          "bytes": "101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f"
+        }
+      ]
+    },
+    "encoding": "8262706b5820101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f"
+  },
+  {
+    "name": "uint 5 in 1-byte argument",
+    "encoding": "1805",
+    "error": "non_canonical"
+  },
+  {
+    "name": "uint 255 in 2-byte argument",
+    "encoding": "1900ff",
+    "error": "non_canonical"
+  },
+  {
+    "name": "uint 65535 in 4-byte argument",
+    "encoding": "1a0000ffff",
+    "error": "non_canonical"
+  },
+  {
+    "name": "uint 2^32-1 in 8-byte argument",
+    "encoding": "1b00000000ffffffff",
+    "error": "non_canonical"
+  },
+  {
+    "name": "bytes length 1 in 1-byte argument",
+    "encoding": "580100",
+    "error": "non_canonical"
+  },
+  {
+    "name": "array length 0 in 1-byte argument",
+    "encoding": "9800",
+    "error": "non_canonical"
+  },
+  {
+    "name": "negative integer",
+    "encoding": "20",
+    "error": "unsupported_type"
+  },
+  {
+    "name": "map",
+    "encoding": "a0",
+    "error": "unsupported_type"
+  },
+  {
+    "name": "tag",
+    "encoding": "c000",
+    "error": "unsupported_type"
+  },
+  {
+    "name": "true",
+    "encoding": "f5",
+    "error": "unsupported_type"
+  },
+  {
+    "name": "undefined",
+    "encoding": "f7",
+    "error": "unsupported_type"
+  },
+  {
+    "name": "half float",
+    "encoding": "f90000",
+    "error": "unsupported_type"
+  },
+  {
+    "name": "double float",
+    "encoding": "fb0000000000000000",
+    "error": "unsupported_type"
+  },
+  {
+    "name": "indefinite array",
+    "encoding": "9fff",
+    "error": "indefinite"
+  },
+  {
+    "name": "indefinite bytes",
+    "encoding": "5fff",
+    "error": "indefinite"
+  },
+  {
+    "name": "indefinite text",
+    "encoding": "7fff",
+    "error": "indefinite"
+  },
+  {
+    "name": "reserved additional info 28",
+    "encoding": "1c",
+    "error": "indefinite"
+  },
+  {
+    "name": "trailing byte",
+    "encoding": "0000",
+    "error": "trailing_bytes"
+  },
+  {
+    "name": "two values",
+    "encoding": "80f6",
+    "error": "trailing_bytes"
+  },
+  {
+    "name": "empty input",
+    "encoding": "",
+    "error": "truncated"
+  },
+  {
+    "name": "bytes shorter than length",
+    "encoding": "4201",
+    "error": "truncated"
+  },
+  {
+    "name": "array shorter than length",
+    "encoding": "8201",
+    "error": "truncated"
+  },
+  {
+    "name": "missing argument byte",
+    "encoding": "18",
+    "error": "truncated"
+  },
+  {
+    "name": "invalid utf8",
+    "encoding": "62fffe",
+    "error": "invalid_utf8"
+  },
+  {
+    "name": "utf8 overlong encoding",
+    "encoding": "62c0af",
+    "error": "invalid_utf8"
+  },
+  {
+    "name": "utf8 surrogate",
+    "encoding": "63eda080",
+    "error": "invalid_utf8"
+  },
+  {
+    "name": "arrays nested 17 deep",
+    "encoding": "818181818181818181818181818181818100",
+    "error": "too_deep"
+  },
+  {
+    "name": "arrays nested 16 deep",
+    "value": {
+      "array": [
+        {
+          "array": [
+            {
+              "array": [
+                {
+                  "array": [
+                    {
+                      "array": [
+                        {
+                          "array": [
+                            {
+                              "array": [
+                                {
+                                  "array": [
+                                    {
+                                      "array": [
+                                        {
+                                          "array": [
+                                            {
+                                              "array": [
+                                                {
+                                                  "array": [
+                                                    {
+                                                      "array": [
+                                                        {
+                                                          "array": [
+                                                            {
+                                                              "array": [
+                                                                {
+                                                                  "array": [
+                                                                    {
+                                                                      "uint": "0"
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "encoding": "8181818181818181818181818181818100"
+  }
+]

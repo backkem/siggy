@@ -1,0 +1,35 @@
+[package]
+name = "siggy-vectors"
+description = "Deterministic test-vector generator for vectors/v1 (spec Appendix C)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "siggy-vectors"
+path = "src/main.rs"
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-guard = { workspace = true }
+siggy-room = { workspace = true }
+siggy-room-pk = { workspace = true }
+siggy-room-client = { workspace = true }
+siggy-e2e = { workspace = true, features = ["insecure-test-vectors"] }
+siggy-admission-pow = { workspace = true, features = ["solver"] }
+siggy-binding = { workspace = true }
+siggy-doorbell = { workspace = true }
+siggy-passkey = { workspace = true, features = ["test-vectors"] }
+ed25519-dalek = { workspace = true }
+sha2 = { workspace = true }
+hmac = { workspace = true }
+aes-gcm = { workspace = true }
+hex = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,24 @@
+[package]
+name = "siggy-room-client"
+description = "Client-side room secrets for the pk scheme: room authority, peer keys, credentials and request proofs (specs/room-pk.md)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-room = { workspace = true }
+siggy-room-pk = { workspace = true }
+siggy-e2e = { workspace = true }
+ed25519-dalek = { workspace = true, features = ["rand_core"] }
+rand_core = { workspace = true, features = ["getrandom"] }
+getrandom = { workspace = true }
+zeroize = { workspace = true }
+
+[target.'cfg(all(target_arch = "wasm32", target_os = "unknown"))'.dependencies]
+getrandom = { workspace = true, features = ["js"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,28 @@
+[package]
+name = "siggy-admission-pow"
+description = "The pow admission scheme: proof of work bound to one request (specs/admission-pow.md)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+default = []
+# Client-side brute-force solver (admission-pow.md §4).
+solver = []
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-admission = { workspace = true }
+sha2 = { workspace = true }
+
+[dev-dependencies]
+siggy-room = { workspace = true }
+
+[lints]
+workspace = true
+
+[[example]]
+name = "solve"
+required-features = ["solver"]

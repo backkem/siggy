@@ -1,0 +1,521 @@
+[
+  {
+    "name": "auth connect initiator",
+    "kind": "siggy_auth",
+    "op": "connect",
+    "credential": "825868886973696767792d6361700158207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b582029acbae141bccaf0b22e1a94d34d0bc7361e526d0bfe12c89794bc9322966dd700031a7735940050707172737475767778797a7b7c7d7e7f58404cf213a80f059f53fb8a00115148cbcadec6c4fca5a0930a613a5389fa9ae9941f76ffb0170dabdb911131d7440be91f4c94e912f6e66075b09c1f9ef335f40d",
+    "timestamp": 1700000000,
+    "request_nonce": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+    "proof": "72243b7cd2f49396e9117fb9720e851cedb928b6f7aea4abc653104a8a258596f087d4808c26dd9cbebb6d6f1935d8918b0566bde98a81c1d24edd4ba360030e",
+    "admission": null,
+    "encoding": "8558ad825868886973696767792d6361700158207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b582029acbae141bccaf0b22e1a94d34d0bc7361e526d0bfe12c89794bc9322966dd700031a7735940050707172737475767778797a7b7c7d7e7f58404cf213a80f059f53fb8a00115148cbcadec6c4fca5a0930a613a5389fa9ae9941f76ffb0170dabdb911131d7440be91f4c94e912f6e66075b09c1f9ef335f40d1a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf584072243b7cd2f49396e9117fb9720e851cedb928b6f7aea4abc653104a8a258596f087d4808c26dd9cbebb6d6f1935d8918b0566bde98a81c1d24edd4ba360030ef6",
+    "header": "hVitglhoiGlzaWdneS1jYXABWCB3duhwuTNU8qCyTCPyo2zE6A4iMhjBuXkm_dAYOWorm1ggKay64UG8yvCyLhqU000LxzYeUm0L_hLIl5S8kyKWbdcAAxp3NZQAUHBxcnN0dXZ3eHl6e3x9fn9YQEzyE6gPBZ9T-4oAEVFIy8rexsT8paCTCmE6U4n6mumUH3b_sBcNq9uRETHXRAvpH0yU6RL25mB1sJwfnvM19A0aZVPxAFCgoaKjpKWmp6ipqqusra6vWEByJDt80vSTlukRf7lyDoUc7bkotveupKvGUxBKiiWFlvCH1ICMJt2cvrttbxk12JGLBWa96YqBwdJO3UujYAMO9g",
+    "subprotocol": "siggy.auth.hVitglhoiGlzaWdneS1jYXABWCB3duhwuTNU8qCyTCPyo2zE6A4iMhjBuXkm_dAYOWorm1ggKay64UG8yvCyLhqU000LxzYeUm0L_hLIl5S8kyKWbdcAAxp3NZQAUHBxcnN0dXZ3eHl6e3x9fn9YQEzyE6gPBZ9T-4oAEVFIy8rexsT8paCTCmE6U4n6mumUH3b_sBcNq9uRETHXRAvpH0yU6RL25mB1sJwfnvM19A0aZVPxAFCgoaKjpKWmp6ipqqusra6vWEByJDt80vSTlukRf7lyDoUc7bkotveupKvGUxBKiiWFlvCH1ICMJt2cvrttbxk12JGLBWa96YqBwdJO3UujYAMO9g",
+    "protocol_header": "siggy.v1, siggy.auth.hVitglhoiGlzaWdneS1jYXABWCB3duhwuTNU8qCyTCPyo2zE6A4iMhjBuXkm_dAYOWorm1ggKay64UG8yvCyLhqU000LxzYeUm0L_hLIl5S8kyKWbdcAAxp3NZQAUHBxcnN0dXZ3eHl6e3x9fn9YQEzyE6gPBZ9T-4oAEVFIy8rexsT8paCTCmE6U4n6mumUH3b_sBcNq9uRETHXRAvpH0yU6RL25mB1sJwfnvM19A0aZVPxAFCgoaKjpKWmp6ipqqusra6vWEByJDt80vSTlukRf7lyDoUc7bkotveupKvGUxBKiiWFlvCH1ICMJt2cvrttbxk12JGLBWa96YqBwdJO3UujYAMO9g"
+  },
+  {
+    "name": "auth connect responder with pow",
+    "kind": "siggy_auth",
+    "op": "connect",
+    "credential": "825868886973696767792d6361700158207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b58208bb04e1c1b83dddf311f5bcddf7c50ede3c0802f47ec796e2a131cf41298d9f301031a7735940050808182838485868788898a8b8c8d8e8f58409583d6efce88381119a5d5a7ff2da87b11af016629892c17e35a0f337f60c5404a3cfc62ef4ca1c796844da20355bec977be2b619797ee6a2bc264484abd6b07",
+    "timestamp": 1700000000,
+    "request_nonce": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+    "proof": "d27d3a0a3b5936aa0b8cb9a1bdc161b42a33f233853eb9fb99633d78cc5190768b5b91f1148c18e6b8b80e6c5d3e37af48a7344fe3a718f9407967d7683ecf08",
+    "admission": {
+      "scheme": "pow",
+      "credential": "0708090a0b0c0d0e"
+    },
+    "encoding": "8558ad825868886973696767792d6361700158207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b58208bb04e1c1b83dddf311f5bcddf7c50ede3c0802f47ec796e2a131cf41298d9f301031a7735940050808182838485868788898a8b8c8d8e8f58409583d6efce88381119a5d5a7ff2da87b11af016629892c17e35a0f337f60c5404a3cfc62ef4ca1c796844da20355bec977be2b619797ee6a2bc264484abd6b071a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf5840d27d3a0a3b5936aa0b8cb9a1bdc161b42a33f233853eb9fb99633d78cc5190768b5b91f1148c18e6b8b80e6c5d3e37af48a7344fe3a718f9407967d7683ecf088263706f77480708090a0b0c0d0e",
+    "header": "hVitglhoiGlzaWdneS1jYXABWCB3duhwuTNU8qCyTCPyo2zE6A4iMhjBuXkm_dAYOWorm1ggi7BOHBuD3d8xH1vN33xQ7ePAgC9H7HluKhMc9BKY2fMBAxp3NZQAUICBgoOEhYaHiImKi4yNjo9YQJWD1u_OiDgRGaXVp_8tqHsRrwFmKYksF-NaDzN_YMVASjz8Yu9MoceWhE2iA1W-yXe-K2GXl-5qK8JkSEq9awcaZVPxAFCgoaKjpKWmp6ipqqusra6vWEDSfToKO1k2qguMuaG9wWG0KjPyM4U-ufuZYz14zFGQdotbkfEUjBjmuLgObF0-N69IpzRP46cY-UB5Z9doPs8IgmNwb3dIBwgJCgsMDQ4",
+    "subprotocol": "siggy.auth.hVitglhoiGlzaWdneS1jYXABWCB3duhwuTNU8qCyTCPyo2zE6A4iMhjBuXkm_dAYOWorm1ggi7BOHBuD3d8xH1vN33xQ7ePAgC9H7HluKhMc9BKY2fMBAxp3NZQAUICBgoOEhYaHiImKi4yNjo9YQJWD1u_OiDgRGaXVp_8tqHsRrwFmKYksF-NaDzN_YMVASjz8Yu9MoceWhE2iA1W-yXe-K2GXl-5qK8JkSEq9awcaZVPxAFCgoaKjpKWmp6ipqqusra6vWEDSfToKO1k2qguMuaG9wWG0KjPyM4U-ufuZYz14zFGQdotbkfEUjBjmuLgObF0-N69IpzRP46cY-UB5Z9doPs8IgmNwb3dIBwgJCgsMDQ4",
+    "protocol_header": "siggy.v1, siggy.auth.hVitglhoiGlzaWdneS1jYXABWCB3duhwuTNU8qCyTCPyo2zE6A4iMhjBuXkm_dAYOWorm1ggi7BOHBuD3d8xH1vN33xQ7ePAgC9H7HluKhMc9BKY2fMBAxp3NZQAUICBgoOEhYaHiImKi4yNjo9YQJWD1u_OiDgRGaXVp_8tqHsRrwFmKYksF-NaDzN_YMVASjz8Yu9MoceWhE2iA1W-yXe-K2GXl-5qK8JkSEq9awcaZVPxAFCgoaKjpKWmp6ipqqusra6vWEDSfToKO1k2qguMuaG9wWG0KjPyM4U-ufuZYz14zFGQdotbkfEUjBjmuLgObF0-N69IpzRP46cY-UB5Z9doPs8IgmNwb3dIBwgJCgsMDQ4"
+  },
+  {
+    "name": "auth send responder",
+    "kind": "siggy_auth",
+    "op": "send",
+    "credential": "825868886973696767792d6361700158207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b58208bb04e1c1b83dddf311f5bcddf7c50ede3c0802f47ec796e2a131cf41298d9f301031a7735940050808182838485868788898a8b8c8d8e8f58409583d6efce88381119a5d5a7ff2da87b11af016629892c17e35a0f337f60c5404a3cfc62ef4ca1c796844da20355bec977be2b619797ee6a2bc264484abd6b07",
+    "timestamp": 1700000000,
+    "request_nonce": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+    "proof": "8c280561ad01981ac1802094ecad6782f8109a7d5b593c2ba9c6715e6981293b7a8a3be6554b28eefb8e14d93187af5e59eefc8032a6a51df0da7b284c16340c",
+    "admission": null,
+    "encoding": "8558ad825868886973696767792d6361700158207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b58208bb04e1c1b83dddf311f5bcddf7c50ede3c0802f47ec796e2a131cf41298d9f301031a7735940050808182838485868788898a8b8c8d8e8f58409583d6efce88381119a5d5a7ff2da87b11af016629892c17e35a0f337f60c5404a3cfc62ef4ca1c796844da20355bec977be2b619797ee6a2bc264484abd6b071a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf58408c280561ad01981ac1802094ecad6782f8109a7d5b593c2ba9c6715e6981293b7a8a3be6554b28eefb8e14d93187af5e59eefc8032a6a51df0da7b284c16340cf6",
+    "header": "hVitglhoiGlzaWdneS1jYXABWCB3duhwuTNU8qCyTCPyo2zE6A4iMhjBuXkm_dAYOWorm1ggi7BOHBuD3d8xH1vN33xQ7ePAgC9H7HluKhMc9BKY2fMBAxp3NZQAUICBgoOEhYaHiImKi4yNjo9YQJWD1u_OiDgRGaXVp_8tqHsRrwFmKYksF-NaDzN_YMVASjz8Yu9MoceWhE2iA1W-yXe-K2GXl-5qK8JkSEq9awcaZVPxAFCgoaKjpKWmp6ipqqusra6vWECMKAVhrQGYGsGAIJTsrWeC-BCafVtZPCupxnFeaYEpO3qKO-ZVSyju-44U2TGHr15Z7vyAMqalHfDaeyhMFjQM9g",
+    "subprotocol": "siggy.auth.hVitglhoiGlzaWdneS1jYXABWCB3duhwuTNU8qCyTCPyo2zE6A4iMhjBuXkm_dAYOWorm1ggi7BOHBuD3d8xH1vN33xQ7ePAgC9H7HluKhMc9BKY2fMBAxp3NZQAUICBgoOEhYaHiImKi4yNjo9YQJWD1u_OiDgRGaXVp_8tqHsRrwFmKYksF-NaDzN_YMVASjz8Yu9MoceWhE2iA1W-yXe-K2GXl-5qK8JkSEq9awcaZVPxAFCgoaKjpKWmp6ipqqusra6vWECMKAVhrQGYGsGAIJTsrWeC-BCafVtZPCupxnFeaYEpO3qKO-ZVSyju-44U2TGHr15Z7vyAMqalHfDaeyhMFjQM9g",
+    "protocol_header": "siggy.v1, siggy.auth.hVitglhoiGlzaWdneS1jYXABWCB3duhwuTNU8qCyTCPyo2zE6A4iMhjBuXkm_dAYOWorm1ggi7BOHBuD3d8xH1vN33xQ7ePAgC9H7HluKhMc9BKY2fMBAxp3NZQAUICBgoOEhYaHiImKi4yNjo9YQJWD1u_OiDgRGaXVp_8tqHsRrwFmKYksF-NaDzN_YMVASjz8Yu9MoceWhE2iA1W-yXe-K2GXl-5qK8JkSEq9awcaZVPxAFCgoaKjpKWmp6ipqqusra6vWECMKAVhrQGYGsGAIJTsrWeC-BCafVtZPCupxnFeaYEpO3qKO-ZVSyju-44U2TGHr15Z7vyAMqalHfDaeyhMFjQM9g"
+  },
+  {
+    "name": "control subscribed",
+    "kind": "control_frame",
+    "type": "subscribed",
+    "expires_at": 1700000060,
+    "json": "{\"type\":\"subscribed\",\"expires_at\":1700000060}"
+  },
+  {
+    "name": "control subscribed zero",
+    "kind": "control_frame",
+    "type": "subscribed",
+    "expires_at": 0,
+    "json": "{\"type\":\"subscribed\",\"expires_at\":0}"
+  },
+  {
+    "name": "control ping",
+    "kind": "control_frame",
+    "type": "ping",
+    "json": "{\"type\":\"ping\"}"
+  },
+  {
+    "name": "status bad_request",
+    "kind": "status",
+    "code": "bad_request",
+    "http_status": 400,
+    "binding_status": 400,
+    "close_code": 4400
+  },
+  {
+    "name": "status unauthorized",
+    "kind": "status",
+    "code": "unauthorized",
+    "http_status": 401,
+    "binding_status": 401,
+    "close_code": 4401
+  },
+  {
+    "name": "status clock_skew",
+    "kind": "status",
+    "code": "clock_skew",
+    "http_status": 401,
+    "binding_status": 401,
+    "close_code": 4408
+  },
+  {
+    "name": "status admission_required",
+    "kind": "status",
+    "code": "admission_required",
+    "http_status": 402,
+    "binding_status": 402,
+    "close_code": 4402
+  },
+  {
+    "name": "status admission_rejected",
+    "kind": "status",
+    "code": "admission_rejected",
+    "http_status": 402,
+    "binding_status": 402,
+    "close_code": 4412
+  },
+  {
+    "name": "status forbidden",
+    "kind": "status",
+    "code": "forbidden",
+    "http_status": 403,
+    "binding_status": 403,
+    "close_code": 4403
+  },
+  {
+    "name": "status not_found",
+    "kind": "status",
+    "code": "not_found",
+    "http_status": 404,
+    "binding_status": 404,
+    "close_code": 4404
+  },
+  {
+    "name": "status too_large",
+    "kind": "status",
+    "code": "too_large",
+    "http_status": 413,
+    "binding_status": 413,
+    "close_code": 4413
+  },
+  {
+    "name": "status plaintext_suspected",
+    "kind": "status",
+    "code": "plaintext_suspected",
+    "http_status": 422,
+    "binding_status": 422,
+    "close_code": 4422
+  },
+  {
+    "name": "status rate_limited",
+    "kind": "status",
+    "code": "rate_limited",
+    "http_status": 429,
+    "binding_status": 429,
+    "close_code": 4429
+  },
+  {
+    "name": "status internal",
+    "kind": "status",
+    "code": "internal",
+    "http_status": 500,
+    "binding_status": 500,
+    "close_code": 4500
+  },
+  {
+    "name": "status admission_unavailable",
+    "kind": "status",
+    "code": "admission_unavailable",
+    "http_status": 502,
+    "binding_status": 502,
+    "close_code": 4502
+  },
+  {
+    "name": "status unavailable",
+    "kind": "status",
+    "code": "unavailable",
+    "http_status": 503,
+    "binding_status": 503,
+    "close_code": 4503
+  },
+  {
+    "name": "status session_expired",
+    "kind": "status",
+    "code": "session_expired",
+    "http_status": null,
+    "binding_status": 400,
+    "close_code": 4001
+  },
+  {
+    "name": "status slow_consumer",
+    "kind": "status",
+    "code": "slow_consumer",
+    "http_status": null,
+    "binding_status": 400,
+    "close_code": 4002
+  },
+  {
+    "name": "error body admission_required",
+    "kind": "error_body",
+    "code": "admission_required",
+    "offers": [
+      {
+        "scheme": "pow",
+        "params": "8112",
+        "max_connection_age": 30
+      }
+    ],
+    "http_status": 402,
+    "content_type": "application/cbor",
+    "body": "82191132818363706f77428112181e"
+  },
+  {
+    "name": "error body admission_rejected",
+    "kind": "error_body",
+    "code": "admission_rejected",
+    "offers": [
+      {
+        "scheme": "pow",
+        "params": "8112",
+        "max_connection_age": 30
+      }
+    ],
+    "http_status": 402,
+    "content_type": "application/cbor",
+    "body": "8219113c818363706f77428112181e"
+  },
+  {
+    "name": "error body clock_skew",
+    "kind": "error_body",
+    "code": "clock_skew",
+    "offers": [],
+    "http_status": 401,
+    "content_type": "text/plain",
+    "body": "636c6f636b5f736b6577"
+  },
+  {
+    "name": "error body not_found",
+    "kind": "error_body",
+    "code": "not_found",
+    "offers": [],
+    "http_status": 404,
+    "content_type": "text/plain",
+    "body": "6e6f745f666f756e64"
+  },
+  {
+    "name": "varint 0",
+    "kind": "varint",
+    "value": "0",
+    "encoding": "00"
+  },
+  {
+    "name": "varint 1",
+    "kind": "varint",
+    "value": "1",
+    "encoding": "01"
+  },
+  {
+    "name": "varint 37",
+    "kind": "varint",
+    "value": "37",
+    "encoding": "25"
+  },
+  {
+    "name": "varint 63",
+    "kind": "varint",
+    "value": "63",
+    "encoding": "3f"
+  },
+  {
+    "name": "varint 64",
+    "kind": "varint",
+    "value": "64",
+    "encoding": "4040"
+  },
+  {
+    "name": "varint 15293",
+    "kind": "varint",
+    "value": "15293",
+    "encoding": "7bbd"
+  },
+  {
+    "name": "varint 16383",
+    "kind": "varint",
+    "value": "16383",
+    "encoding": "7fff"
+  },
+  {
+    "name": "varint 16384",
+    "kind": "varint",
+    "value": "16384",
+    "encoding": "80004000"
+  },
+  {
+    "name": "varint 494878333",
+    "kind": "varint",
+    "value": "494878333",
+    "encoding": "9d7f3e7d"
+  },
+  {
+    "name": "varint 1073741823",
+    "kind": "varint",
+    "value": "1073741823",
+    "encoding": "bfffffff"
+  },
+  {
+    "name": "varint 1073741824",
+    "kind": "varint",
+    "value": "1073741824",
+    "encoding": "c000000040000000"
+  },
+  {
+    "name": "varint 151288809941952652",
+    "kind": "varint",
+    "value": "151288809941952652",
+    "encoding": "c2197c5eff14e88c"
+  },
+  {
+    "name": "varint 4611686018427387903",
+    "kind": "varint",
+    "value": "4611686018427387903",
+    "encoding": "ffffffffffffffff"
+  },
+  {
+    "name": "varint read 2-byte one",
+    "kind": "varint_read",
+    "encoding": "4001",
+    "value": "1",
+    "length": 2
+  },
+  {
+    "name": "varint read 4-byte one",
+    "kind": "varint_read",
+    "encoding": "80000001",
+    "value": "1",
+    "length": 4
+  },
+  {
+    "name": "varint read 8-byte 37",
+    "kind": "varint_read",
+    "encoding": "c000000000000025",
+    "value": "37",
+    "length": 8
+  },
+  {
+    "name": "varint read with trailing bytes",
+    "kind": "varint_read",
+    "encoding": "25ffff",
+    "value": "37",
+    "length": 1
+  },
+  {
+    "name": "frame subscribed",
+    "kind": "wt_frame",
+    "meaning": "subscribed",
+    "frame_type": 0,
+    "expires_at": 1700000030,
+    "value": "811a6553f11e",
+    "encoding": "0006811a6553f11e"
+  },
+  {
+    "name": "frame deliver",
+    "kind": "wt_frame",
+    "meaning": "deliver",
+    "frame_type": 1,
+    "envelope": "8601015820675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f5820392d174a38b3b1beafaf1fe824870841c5fa531bc6eafdb6402c124664488c1c0358a03c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadb",
+    "value": "8601015820675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f5820392d174a38b3b1beafaf1fe824870841c5fa531bc6eafdb6402c124664488c1c0358a03c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadb",
+    "encoding": "0140ea8601015820675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f5820392d174a38b3b1beafaf1fe824870841c5fa531bc6eafdb6402c124664488c1c0358a03c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadb"
+  },
+  {
+    "name": "frame header deliver large",
+    "kind": "wt_frame_header",
+    "frame_type": 1,
+    "value_len": 20042,
+    "header": "0180004e4a"
+  },
+  {
+    "name": "frame closing session_expired",
+    "kind": "wt_frame",
+    "meaning": "closing",
+    "frame_type": 2,
+    "code": 4001,
+    "value": "81190fa1",
+    "encoding": "020481190fa1"
+  },
+  {
+    "name": "frame closing unavailable",
+    "kind": "wt_frame",
+    "meaning": "closing",
+    "frame_type": 2,
+    "code": 4503,
+    "value": "81191197",
+    "encoding": "020481191197"
+  },
+  {
+    "name": "frame closing slow_consumer",
+    "kind": "wt_frame",
+    "meaning": "closing",
+    "frame_type": 2,
+    "code": 4002,
+    "value": "81190fa2",
+    "encoding": "020481190fa2"
+  },
+  {
+    "name": "frame info",
+    "kind": "wt_frame",
+    "meaning": "info",
+    "frame_type": 16,
+    "value": "866a73696767792d696e666f018262706b66782d7465737419c000183c85818363706f77428112181e80808000",
+    "encoding": "102d866a73696767792d696e666f018262706b66782d7465737419c000183c85818363706f77428112181e80808000"
+  },
+  {
+    "name": "info invalid: a room scheme twice",
+    "kind": "info_invalid",
+    "encoding": "866a73696767792d696e666f018262706b62706b19c000183c85818363706f77428112181e80808000"
+  },
+  {
+    "name": "info invalid: no pk",
+    "kind": "info_invalid",
+    "encoding": "866a73696767792d696e666f018166782d7465737419c000183c85818363706f77428112181e80808000"
+  },
+  {
+    "name": "info invalid: an uppercase scheme",
+    "kind": "info_invalid",
+    "encoding": "866a73696767792d696e666f018262706b62506b19c000183c85818363706f77428112181e80808000"
+  },
+  {
+    "name": "info invalid: a scheme of 17 characters",
+    "kind": "info_invalid",
+    "encoding": "866a73696767792d696e666f018262706b716162636465666768696a6b6c6d6e6f707119c000183c85818363706f77428112181e80808000"
+  },
+  {
+    "name": "info invalid: max_ciphertext 49153",
+    "kind": "info_invalid",
+    "encoding": "866a73696767792d696e666f018262706b66782d7465737419c001183c85818363706f77428112181e80808000"
+  },
+  {
+    "name": "info invalid: an offer twice in connect",
+    "kind": "info_invalid",
+    "encoding": "866a73696767792d696e666f018262706b66782d7465737419c000183c85828363706f77428112181e8363706f77428112f680808000"
+  },
+  {
+    "name": "info invalid: an age on a send offer",
+    "kind": "info_invalid",
+    "encoding": "866a73696767792d696e666f018262706b66782d7465737419c000183c85818363706f77428112181e818363706f77428112181e808000"
+  },
+  {
+    "name": "info invalid: an age on an admit offer",
+    "kind": "info_invalid",
+    "encoding": "866a73696767792d696e666f018262706b66782d7465737419c000183c85818363706f77428112181e80818363706f77428112181e8000"
+  },
+  {
+    "name": "info invalid: an empty offer scheme",
+    "kind": "info_invalid",
+    "encoding": "866a73696767792d696e666f018262706b66782d7465737419c000183c85818363706f77428112181e808081836040f600"
+  },
+  {
+    "name": "connect reply ok",
+    "kind": "connect_reply",
+    "code": 0,
+    "encoding": "8100"
+  },
+  {
+    "name": "connect reply unauthorized",
+    "kind": "connect_reply",
+    "code": 4401,
+    "encoding": "81191131"
+  },
+  {
+    "name": "connect reply admission_required",
+    "kind": "connect_reply",
+    "code": 4402,
+    "encoding": "81191132"
+  },
+  {
+    "name": "connect reply clock_skew",
+    "kind": "connect_reply",
+    "code": 4408,
+    "encoding": "81191138"
+  },
+  {
+    "name": "send request",
+    "kind": "send_request",
+    "session_credential": "825868886973696767792d6361700158207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b58208bb04e1c1b83dddf311f5bcddf7c50ede3c0802f47ec796e2a131cf41298d9f301031a7735940050808182838485868788898a8b8c8d8e8f58409583d6efce88381119a5d5a7ff2da87b11af016629892c17e35a0f337f60c5404a3cfc62ef4ca1c796844da20355bec977be2b619797ee6a2bc264484abd6b07",
+    "timestamp": 1700000000,
+    "request_nonce": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+    "proof": "8c280561ad01981ac1802094ecad6782f8109a7d5b593c2ba9c6715e6981293b7a8a3be6554b28eefb8e14d93187af5e59eefc8032a6a51df0da7b284c16340c",
+    "admission": null,
+    "envelope": "8601015820675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f5820392d174a38b3b1beafaf1fe824870841c5fa531bc6eafdb6402c124664488c1c0358a03c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadb",
+    "encoding": "851a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf58408c280561ad01981ac1802094ecad6782f8109a7d5b593c2ba9c6715e6981293b7a8a3be6554b28eefb8e14d93187af5e59eefc8032a6a51df0da7b284c16340cf658ea8601015820675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f5820392d174a38b3b1beafaf1fe824870841c5fa531bc6eafdb6402c124664488c1c0358a03c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadb"
+  },
+  {
+    "name": "send request with pow",
+    "kind": "send_request",
+    "session_credential": "825868886973696767792d6361700158207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b58208bb04e1c1b83dddf311f5bcddf7c50ede3c0802f47ec796e2a131cf41298d9f301031a7735940050808182838485868788898a8b8c8d8e8f58409583d6efce88381119a5d5a7ff2da87b11af016629892c17e35a0f337f60c5404a3cfc62ef4ca1c796844da20355bec977be2b619797ee6a2bc264484abd6b07",
+    "timestamp": 1700000000,
+    "request_nonce": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+    "proof": "8c280561ad01981ac1802094ecad6782f8109a7d5b593c2ba9c6715e6981293b7a8a3be6554b28eefb8e14d93187af5e59eefc8032a6a51df0da7b284c16340c",
+    "admission": {
+      "scheme": "pow",
+      "credential": "0708090a0b0c0d0e"
+    },
+    "envelope": "8601015820675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f5820392d174a38b3b1beafaf1fe824870841c5fa531bc6eafdb6402c124664488c1c0358a03c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadb",
+    "encoding": "851a6553f10050a0a1a2a3a4a5a6a7a8a9aaabacadaeaf58408c280561ad01981ac1802094ecad6782f8109a7d5b593c2ba9c6715e6981293b7a8a3be6554b28eefb8e14d93187af5e59eefc8032a6a51df0da7b284c16340c8263706f77480708090a0b0c0d0e58ea8601015820675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f5820392d174a38b3b1beafaf1fe824870841c5fa531bc6eafdb6402c124664488c1c0358a03c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadb"
+  },
+  {
+    "name": "send response accepted",
+    "kind": "send_response",
+    "code": 0,
+    "message_id": "HzrhWaTwy4XC-wfRskVNnw",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "envelope": "8601015820675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f5820392d174a38b3b1beafaf1fe824870841c5fa531bc6eafdb6402c124664488c1c0358a03c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadb",
+    "encoding": "820076487a726857615477793458432d776652736b564e6e77"
+  },
+  {
+    "name": "send response 4403",
+    "kind": "send_response",
+    "code": 4403,
+    "message_id": null,
+    "encoding": "82191133f6"
+  },
+  {
+    "name": "send response 4422",
+    "kind": "send_response",
+    "code": 4422,
+    "message_id": null,
+    "encoding": "82191146f6"
+  }
+]

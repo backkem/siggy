@@ -1,0 +1,15 @@
+[package]
+name = "siggy-admission"
+description = "Admission scheme trait and inline policy evaluation (spec.md §7)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-room = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,40 @@
+[package]
+name = "siggy-integration-tests"
+description = "Client-server tests: the Rust SDK against the in-process standalone relay, over both bindings"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+serde_json = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+siggy-client = { workspace = true, features = ["full"] }
+siggy-doorbell = { workspace = true }
+siggy-host-standalone = { workspace = true }
+siggy-proto = { workspace = true }
+siggy-binding = { workspace = true }
+siggy-e2e = { workspace = true }
+siggy-room = { workspace = true }
+siggy-room-pk = { workspace = true }
+siggy-room-client = { workspace = true }
+siggy-passkey = { workspace = true }
+siggy-admission-pow = { workspace = true, features = ["solver"] }
+siggy-relay-core = { workspace = true }
+ed25519-dalek = { workspace = true, features = ["rand_core"] }
+getrandom = { workspace = true }
+futures = { workspace = true }
+tokio = { workspace = true }
+tokio-tungstenite = { workspace = true }
+reqwest = { workspace = true }
+wtransport = { workspace = true }
+# Not in [workspace.dependencies]: a rustls client configuration trusting the
+# relay's development certificate for the raw HTTPS and WebSocket clients.
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+
+[lints]
+workspace = true

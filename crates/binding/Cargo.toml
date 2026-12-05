@@ -1,0 +1,15 @@
+[package]
+name = "siggy-binding"
+description = "Pure wire codecs for the siggy HTTPS+WebSocket and WebTransport bindings"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+siggy-proto = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

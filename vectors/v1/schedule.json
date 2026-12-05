@@ -1,0 +1,338 @@
+[
+  {
+    "name": "pk room",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "master": "d94c5860974065ee43ff8dca319c13d7b28eb72a405b07fbb562fb1b1696219c",
+    "phase_bytes": "2a1619a66ab2f4e1",
+    "phase": 993,
+    "reference_time": 1700000000,
+    "first_slots": [
+      {
+        "level": 0,
+        "slot": 1700000013
+      },
+      {
+        "level": 1,
+        "slot": 1700000013
+      },
+      {
+        "level": 2,
+        "slot": 1700000073
+      },
+      {
+        "level": 3,
+        "slot": 1700000193
+      },
+      {
+        "level": 4,
+        "slot": 1700000193
+      },
+      {
+        "level": 5,
+        "slot": 1700000673
+      },
+      {
+        "level": 6,
+        "slot": 1700001633
+      }
+    ]
+  },
+  {
+    "name": "other pk room",
+    "room": {
+      "scheme": "pk",
+      "room_id": "e0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "master": "7d72c8308d4849bb376d4d9937d0a7d6ffca328dc1e3d8aa38771aeebc844203",
+    "phase_bytes": "e3e464fb01ef6b23",
+    "phase": 1443,
+    "reference_time": 1700000000,
+    "first_slots": [
+      {
+        "level": 0,
+        "slot": 1700000013
+      },
+      {
+        "level": 1,
+        "slot": 1700000043
+      },
+      {
+        "level": 2,
+        "slot": 1700000043
+      },
+      {
+        "level": 3,
+        "slot": 1700000163
+      },
+      {
+        "level": 4,
+        "slot": 1700000163
+      },
+      {
+        "level": 5,
+        "slot": 1700000163
+      },
+      {
+        "level": 6,
+        "slot": 1700000163
+      }
+    ]
+  },
+  {
+    "name": "x-test room",
+    "room": {
+      "scheme": "x-test",
+      "room_id": "d0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "master": "28dd973d8fa7501ae01d979eeb9a3f51f87eb3804f49b9bc6415179e874f77d3",
+    "phase_bytes": "a03a5206358403fa",
+    "phase": 1914,
+    "reference_time": 1700000000,
+    "first_slots": [
+      {
+        "level": 0,
+        "slot": 1700000004
+      },
+      {
+        "level": 1,
+        "slot": 1700000034
+      },
+      {
+        "level": 2,
+        "slot": 1700000034
+      },
+      {
+        "level": 3,
+        "slot": 1700000154
+      },
+      {
+        "level": 4,
+        "slot": 1700000154
+      },
+      {
+        "level": 5,
+        "slot": 1700000634
+      },
+      {
+        "level": 6,
+        "slot": 1700000634
+      }
+    ]
+  },
+  {
+    "name": "zero secret",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "0000000000000000000000000000000000000000000000000000000000000000",
+    "master": "1e63a7f6edf2f8d284e88aca668dbd7cbd0936fe57de3e2a4cd685e8e6618572",
+    "phase_bytes": "93fa78e3c76210eb",
+    "phase": 107,
+    "reference_time": 1700000000,
+    "first_slots": [
+      {
+        "level": 0,
+        "slot": 1700000027
+      },
+      {
+        "level": 1,
+        "slot": 1700000027
+      },
+      {
+        "level": 2,
+        "slot": 1700000027
+      },
+      {
+        "level": 3,
+        "slot": 1700000027
+      },
+      {
+        "level": 4,
+        "slot": 1700000267
+      },
+      {
+        "level": 5,
+        "slot": 1700000747
+      },
+      {
+        "level": 6,
+        "slot": 1700000747
+      }
+    ]
+  },
+  {
+    "name": "pk room secret variant 0",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "4142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f60",
+    "master": "f9c47b00488aa237f349b9dfa64d22670321d1fbc0ebb7972cf0bee989dfa664",
+    "phase_bytes": "3115e11e0628b869",
+    "phase": 105,
+    "reference_time": 1700000000,
+    "first_slots": [
+      {
+        "level": 0,
+        "slot": 1700000025
+      },
+      {
+        "level": 1,
+        "slot": 1700000025
+      },
+      {
+        "level": 2,
+        "slot": 1700000025
+      },
+      {
+        "level": 3,
+        "slot": 1700000025
+      },
+      {
+        "level": 4,
+        "slot": 1700000265
+      },
+      {
+        "level": 5,
+        "slot": 1700000745
+      },
+      {
+        "level": 6,
+        "slot": 1700000745
+      }
+    ]
+  },
+  {
+    "name": "pk room secret variant 1",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "5152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f70",
+    "master": "0927a7e420daf1704c193a75891a9331357fd3752346d16ae06b1de9bdb7cb1a",
+    "phase_bytes": "05ea2a24ae6974d1",
+    "phase": 81,
+    "reference_time": 1700000000,
+    "first_slots": [
+      {
+        "level": 0,
+        "slot": 1700000001
+      },
+      {
+        "level": 1,
+        "slot": 1700000001
+      },
+      {
+        "level": 2,
+        "slot": 1700000001
+      },
+      {
+        "level": 3,
+        "slot": 1700000001
+      },
+      {
+        "level": 4,
+        "slot": 1700000241
+      },
+      {
+        "level": 5,
+        "slot": 1700000721
+      },
+      {
+        "level": 6,
+        "slot": 1700000721
+      }
+    ]
+  },
+  {
+    "name": "pk room secret variant 2",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "6162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f80",
+    "master": "b15bbc886b1c1d7384b0b22ba6e108ebf4e29a0376825a79a139a2db978a89d4",
+    "phase_bytes": "4bdc9026a43c5192",
+    "phase": 658,
+    "reference_time": 1700000000,
+    "first_slots": [
+      {
+        "level": 0,
+        "slot": 1700000008
+      },
+      {
+        "level": 1,
+        "slot": 1700000038
+      },
+      {
+        "level": 2,
+        "slot": 1700000098
+      },
+      {
+        "level": 3,
+        "slot": 1700000098
+      },
+      {
+        "level": 4,
+        "slot": 1700000338
+      },
+      {
+        "level": 5,
+        "slot": 1700000338
+      },
+      {
+        "level": 6,
+        "slot": 1700001298
+      }
+    ]
+  },
+  {
+    "name": "pk room secret variant 3",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "7172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f90",
+    "master": "8dfb3e606d038d313abfdfd4fb61f320c8e5823822d41908f8f043bf109aa76d",
+    "phase_bytes": "f08ae7c809e4c094",
+    "phase": 276,
+    "reference_time": 1700000000,
+    "first_slots": [
+      {
+        "level": 0,
+        "slot": 1700000016
+      },
+      {
+        "level": 1,
+        "slot": 1700000016
+      },
+      {
+        "level": 2,
+        "slot": 1700000076
+      },
+      {
+        "level": 3,
+        "slot": 1700000196
+      },
+      {
+        "level": 4,
+        "slot": 1700000436
+      },
+      {
+        "level": 5,
+        "slot": 1700000916
+      },
+      {
+        "level": 6,
+        "slot": 1700000916
+      }
+    ]
+  }
+]

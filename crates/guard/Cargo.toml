@@ -1,0 +1,14 @@
+[package]
+name = "siggy-guard"
+description = "Ciphertext conformance test: is it indistinguishable from random? (spec §11.6, Appendix B)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+libm = { workspace = true }
+
+[lints]
+workspace = true

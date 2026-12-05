@@ -1,0 +1,50 @@
+# The Workers host under its local runtime (wrangler dev, workerd), on
+# loopback, with no Cloudflare account: the host-independent wire cases, the
+# Rust client's doorbell rendezvous, and the example's two Chromium peers
+# (hosts/cloudflare/README.md). pnpm only.
+name: workers
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  RUST_TOOLCHAIN: "1.98.1"
+  NODE_VERSION: "24"
+  PNPM_VERSION: "10.12.4"
+  # The versions hosts/cloudflare/README.md names: wasm-bindgen-cli must be
+  # the version of the wasm-bindgen crate in Cargo.lock.
+  WORKER_BUILD_VERSION: "0.9.0"
+  WASM_BINDGEN_VERSION: "0.2.130"
+
+jobs:
+  local:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - name: pnpm
+        run: |
+          corepack enable
+          corepack prepare "pnpm@$PNPM_VERSION" --activate
+      - name: Rust toolchain and the Worker's build tools
+        run: |
+          rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --target wasm32-unknown-unknown
+          rustup default "$RUST_TOOLCHAIN"
+          cargo install --locked "worker-build@$WORKER_BUILD_VERSION" "wasm-bindgen-cli@$WASM_BINDGEN_VERSION"
+      - run: hosts/cloudflare/test-local.sh
+      - run: pnpm install --frozen-lockfile
+        working-directory: ts
+      - run: pnpm --filter example test:e2e
+        working-directory: ts
+        env:
+          SIGGY_E2E_RELAY: cloudflare
+          CHROMIUM_PATH: /usr/bin/google-chrome

@@ -1,0 +1,47 @@
+[package]
+name = "siggy-e2e"
+description = "End-to-end signaling encryption: ephemeral X25519 keys, key schedule, AES-256-GCM envelopes, replay window, short authentication string, SignalMessage, padding, fragmentation, credential bundles (spec §4.1, §9-§11)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+# INSECURE. Deterministic constructors and inspection helpers for test
+# vectors and tests: fixed ephemeral key pairs
+# (`EphemeralKeyPair::from_secret_bytes`, `Endpoint::with_key_pair`,
+# `Endpoint::new_session_with`), a start sequence
+# (`Endpoint::set_next_sequence`), fixed SAS random values
+# (`Sas::with_random`), raw X25519, `SessionSecret::as_bytes`, and
+# `Endpoint::peek`/`inspect_sealed`. It must never be enabled in production,
+# nor by any crate that applications depend on: a fixed key pair or a
+# resumed sequence reuses AES-GCM nonces (spec §10.1, §10.3). Only
+# dev-dependencies and the vector generator enable it.
+insecure-test-vectors = []
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-guard = { workspace = true }
+sha2 = { workspace = true }
+hkdf = { workspace = true }
+aes-gcm = { workspace = true, features = ["zeroize"] }
+# Not a workspace dependency: only here to enable zeroization of the AES key
+# schedule inside aes-gcm (the "zeroize" feature of aes-gcm covers GHASH only).
+aes = { version = "0.8", default-features = false, features = ["zeroize"] }
+zeroize = { workspace = true }
+subtle = { workspace = true }
+x25519-dalek = { workspace = true }
+rand_core = { workspace = true, features = ["getrandom"] }
+getrandom = { workspace = true }
+
+[target.'cfg(all(target_arch = "wasm32", target_os = "unknown"))'.dependencies]
+getrandom = { workspace = true, features = ["js"] }
+
+[dev-dependencies]
+hex = { workspace = true }
+hmac = { workspace = true }
+proptest = { workspace = true }
+
+[lints]
+workspace = true

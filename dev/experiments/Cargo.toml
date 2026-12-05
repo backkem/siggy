@@ -1,0 +1,49 @@
+[package]
+name = "siggy-experiments"
+description = "The security reviews' experiments (docs/security/threat-model-standalone.md, Appendix B), re-runnable against a local siggy-relay on Linux"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+# Programs, each one experiment or a set of them; see README.md. They measure, they do
+# not assert: docs/security/README.md §4.3 and §4.8 keep the numbers.
+[[bin]]
+name = "wt-flood"
+path = "src/bin/wt_flood.rs"
+
+[[bin]]
+name = "slow-body"
+path = "src/bin/slow_body.rs"
+
+[[bin]]
+name = "verify-costs"
+path = "src/bin/verify_costs.rs"
+
+# The doorbell and Workers review (docs/security/doorbell-and-workers.md,
+# Appendix A), against a relay already running on loopback.
+[[bin]]
+name = "doorbell-abuse"
+path = "src/bin/doorbell_abuse.rs"
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-room = { workspace = true }
+siggy-room-pk = { workspace = true }
+siggy-room-client = { workspace = true }
+siggy-e2e = { workspace = true }
+siggy-binding = { workspace = true }
+wtransport = { workspace = true }
+tokio = { workspace = true, features = ["full"] }
+sha2 = { workspace = true, features = ["std"] }
+getrandom = { workspace = true }
+hex = { workspace = true }
+ed25519-dalek = { workspace = true }
+siggy-admission-pow = { workspace = true, features = ["solver"] }
+futures = { workspace = true }
+tokio-tungstenite = { workspace = true }
+reqwest = { workspace = true }
+
+[lints]
+workspace = true

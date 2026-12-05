@@ -1,0 +1,49 @@
+[package]
+name = "siggy-host-cloudflare"
+description = "The siggy relay on Cloudflare Workers: a front Worker and Durable Objects holding hibernated WebSockets, in Rust (specs/host-cloudflare.md)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+# The `worker` crate needs 1.91.
+rust-version = "1.91"
+publish = false
+
+[lib]
+# cdylib for the Worker (worker-build), rlib for the native unit tests.
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-room = { workspace = true }
+siggy-room-pk = { workspace = true }
+siggy-admission = { workspace = true }
+siggy-admission-pow = { workspace = true }
+siggy-binding = { workspace = true }
+siggy-relay-core = { workspace = true }
+hex = { workspace = true }
+
+# The Workers runtime: only in the Worker itself (wasm32-unknown-unknown).
+# Elsewhere (natively, and wasm32-wasip1 for the cost measure) the crate builds its
+# configuration and the objects' bookkeeping, which its unit tests cover.
+[target.'cfg(all(target_arch = "wasm32", target_os = "unknown"))'.dependencies]
+worker = "=0.9.0"
+# Reads a request body as a stream, so a refused one is never buffered.
+futures = { workspace = true }
+# The `#[durable_object]` macro names `wasm_bindgen` directly. Pinned to
+# the version the lockfile resolves for `worker`, which worker-build and the
+# wasm-bindgen CLI must match.
+wasm-bindgen = "=0.2.130"
+
+# Not in the Worker: the unit tests and examples/cpu.rs sign real requests.
+[target.'cfg(not(all(target_arch = "wasm32", target_os = "unknown")))'.dev-dependencies]
+ed25519-dalek = { workspace = true, features = ["rand_core"] }
+rand_core = { workspace = true, features = ["getrandom"] }
+# examples/cpu.rs
+siggy-admission-pow = { workspace = true, features = ["solver"] }
+
+[lints]
+workspace = true
+
+# worker-build: wasm-opt is optional; the README says how to run it.
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false

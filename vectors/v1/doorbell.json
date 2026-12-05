@@ -1,0 +1,771 @@
+[
+  {
+    "name": "keys room 0 pk",
+    "kind": "keys",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "master": "d94c5860974065ee43ff8dca319c13d7b28eb72a405b07fbb562fb1b1696219c",
+    "ring_key_initiator": "ca9519bcd46d3283c3e2fe31cdea598213be8568a3c8bc0b7cce846a32f6c755",
+    "ring_key_responder": "0b0b46012f287fe9d9c3fa92dd10dce41a10675d74f14a009cef4d73ff71a557",
+    "rank_key": "0c5dbf28e3656c6d9879787587a33f4ab8379cb4635cde50b3fc4c15051b42a2",
+    "epoch_offset_bytes": "cd83e471401cb535",
+    "epoch_offset": 9013
+  },
+  {
+    "name": "keys room 1 pk",
+    "kind": "keys",
+    "room": {
+      "scheme": "pk",
+      "room_id": "e0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "master": "7d72c8308d4849bb376d4d9937d0a7d6ffca328dc1e3d8aa38771aeebc844203",
+    "ring_key_initiator": "a2ce44f7e634cb2783890b097cd8d7779050b7a3ba022dcdb35d0864f93ce5c9",
+    "ring_key_responder": "9ea20767b0a50bbc9bde28e50ebef3051d9244e941d72a3f6c1993a3b4aa2933",
+    "rank_key": "ce3cb70dd94c1318ceb54a180804d24282cf6e8c718345bf411695b8af059143",
+    "epoch_offset_bytes": "02b7bf532a6c3925",
+    "epoch_offset": 70693
+  },
+  {
+    "name": "keys room 2 x-test",
+    "kind": "keys",
+    "room": {
+      "scheme": "x-test",
+      "room_id": "d0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "master": "28dd973d8fa7501ae01d979eeb9a3f51f87eb3804f49b9bc6415179e874f77d3",
+    "ring_key_initiator": "446d78c49b83b2b30c278e635127d9b89e91942fba410928223a5b35f94f0963",
+    "ring_key_responder": "ee87358f7e0e3d22c906e1b315cb45cc7c4cb05941b22239305f8eb11d25f7cc",
+    "rank_key": "f99b2cc408bc10eecbf19d474d415d548207c88d765742577de2bded3022fc27",
+    "epoch_offset_bytes": "00f723e5c60559c3",
+    "epoch_offset": 84803
+  },
+  {
+    "name": "keys zero secret",
+    "kind": "keys",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "0000000000000000000000000000000000000000000000000000000000000000",
+    "master": "1e63a7f6edf2f8d284e88aca668dbd7cbd0936fe57de3e2a4cd685e8e6618572",
+    "ring_key_initiator": "92425192428e8414968721b8ce5318b982ebd8f4e7e407174d35222bd28a4492",
+    "ring_key_responder": "6592ea3fc0d9a16ad5ea0526d9ec31d2b84958eb9ebb8bb5ea48d94b143e63a1",
+    "rank_key": "073e249088b121ae4d5e5b00348abb3f829ce9b699f5227cf7b8b28dd600add1",
+    "epoch_offset_bytes": "5edd6c6f695476d9",
+    "epoch_offset": 84953
+  },
+  {
+    "name": "ring initiator at 1700000000",
+    "kind": "ring",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "sender_role": 0,
+    "created_at": 1700000000,
+    "ring_key": "ca9519bcd46d3283c3e2fe31cdea598213be8568a3c8bc0b7cce846a32f6c755",
+    "tag_input": "73696767792d72696e670100000000006553f100",
+    "tag": "29831f101a9e813977a0cb20848fa1f9",
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "ring_size": 25
+  },
+  {
+    "name": "ring initiator at 1700000001",
+    "kind": "ring",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "sender_role": 0,
+    "created_at": 1700000001,
+    "ring_key": "ca9519bcd46d3283c3e2fe31cdea598213be8568a3c8bc0b7cce846a32f6c755",
+    "tag_input": "73696767792d72696e670100000000006553f101",
+    "tag": "9fa9330147b8fafcb5bf4c1e4dd76329",
+    "ring": "8401001a6553f101509fa9330147b8fafcb5bf4c1e4dd76329",
+    "ring_size": 25
+  },
+  {
+    "name": "ring initiator at 1700000002",
+    "kind": "ring",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "sender_role": 0,
+    "created_at": 1700000002,
+    "ring_key": "ca9519bcd46d3283c3e2fe31cdea598213be8568a3c8bc0b7cce846a32f6c755",
+    "tag_input": "73696767792d72696e670100000000006553f102",
+    "tag": "7baa3115155f01e0670a74221561bfcb",
+    "ring": "8401001a6553f102507baa3115155f01e0670a74221561bfcb",
+    "ring_size": 25
+  },
+  {
+    "name": "ring initiator at 4294967296",
+    "kind": "ring",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "sender_role": 0,
+    "created_at": 4294967296,
+    "ring_key": "ca9519bcd46d3283c3e2fe31cdea598213be8568a3c8bc0b7cce846a32f6c755",
+    "tag_input": "73696767792d72696e6701000000000100000000",
+    "tag": "cabeff2be16a9d77958589b2bab9db72",
+    "ring": "8401001b000000010000000050cabeff2be16a9d77958589b2bab9db72",
+    "ring_size": 29
+  },
+  {
+    "name": "ring responder at 1700000000",
+    "kind": "ring",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "sender_role": 1,
+    "created_at": 1700000000,
+    "ring_key": "0b0b46012f287fe9d9c3fa92dd10dce41a10675d74f14a009cef4d73ff71a557",
+    "tag_input": "73696767792d72696e670101000000006553f100",
+    "tag": "cbc7adc33b2d002b014502667208f7e3",
+    "ring": "8401011a6553f10050cbc7adc33b2d002b014502667208f7e3",
+    "ring_size": 25
+  },
+  {
+    "name": "ring responder at 1700000001",
+    "kind": "ring",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "sender_role": 1,
+    "created_at": 1700000001,
+    "ring_key": "0b0b46012f287fe9d9c3fa92dd10dce41a10675d74f14a009cef4d73ff71a557",
+    "tag_input": "73696767792d72696e670101000000006553f101",
+    "tag": "4adeba8a38442c0ad006f7c21d44e631",
+    "ring": "8401011a6553f101504adeba8a38442c0ad006f7c21d44e631",
+    "ring_size": 25
+  },
+  {
+    "name": "ring responder at 1700000002",
+    "kind": "ring",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "sender_role": 1,
+    "created_at": 1700000002,
+    "ring_key": "0b0b46012f287fe9d9c3fa92dd10dce41a10675d74f14a009cef4d73ff71a557",
+    "tag_input": "73696767792d72696e670101000000006553f102",
+    "tag": "ed600bac671f55ddcf78ea02bb78f342",
+    "ring": "8401011a6553f10250ed600bac671f55ddcf78ea02bb78f342",
+    "ring_size": 25
+  },
+  {
+    "name": "ring responder at 4294967296",
+    "kind": "ring",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "sender_role": 1,
+    "created_at": 4294967296,
+    "ring_key": "0b0b46012f287fe9d9c3fa92dd10dce41a10675d74f14a009cef4d73ff71a557",
+    "tag_input": "73696767792d72696e6701010000000100000000",
+    "tag": "9cd21a4dc04cfad73382925db2830752",
+    "ring": "8401011b0000000100000000509cd21a4dc04cfad73382925db2830752",
+    "ring_size": 29
+  },
+  {
+    "name": "ring invalid: trailing byte",
+    "kind": "ring_invalid",
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f900",
+    "reason": "trailing byte"
+  },
+  {
+    "name": "ring invalid: created_at not in shortest form",
+    "kind": "ring_invalid",
+    "ring": "8401001b000000006553f1005029831f101a9e813977a0cb20848fa1f9",
+    "reason": "created_at not in shortest form"
+  },
+  {
+    "name": "ring invalid: indefinite-length array",
+    "kind": "ring_invalid",
+    "ring": "9f01001a6553f1005029831f101a9e813977a0cb20848fa1f9ff",
+    "reason": "indefinite-length array"
+  },
+  {
+    "name": "ring invalid: version 2",
+    "kind": "ring_invalid",
+    "ring": "8402001a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "reason": "version 2"
+  },
+  {
+    "name": "ring invalid: sender_role 2",
+    "kind": "ring_invalid",
+    "ring": "8401021a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "reason": "sender_role 2"
+  },
+  {
+    "name": "ring invalid: tag of 15 bytes",
+    "kind": "ring_invalid",
+    "ring": "8401001a6553f1004f29831f101a9e813977a0cb20848fa1",
+    "reason": "tag of 15 bytes"
+  },
+  {
+    "name": "ring invalid: tag of 17 bytes",
+    "kind": "ring_invalid",
+    "ring": "8401001a6553f1005129831f101a9e813977a0cb20848fa1f900",
+    "reason": "tag of 17 bytes"
+  },
+  {
+    "name": "ring invalid: three fields",
+    "kind": "ring_invalid",
+    "ring": "8301001a6553f100",
+    "reason": "three fields"
+  },
+  {
+    "name": "ring invalid: five fields",
+    "kind": "ring_invalid",
+    "ring": "8501001a6553f1005029831f101a9e813977a0cb20848fa1f9f6",
+    "reason": "five fields"
+  },
+  {
+    "name": "ring invalid: created_at as bytes",
+    "kind": "ring_invalid",
+    "ring": "84010048000000006553f1005029831f101a9e813977a0cb20848fa1f9",
+    "reason": "created_at as bytes"
+  },
+  {
+    "name": "ring invalid: tag as text",
+    "kind": "ring_invalid",
+    "ring": "8401001a6553f1007030313233343536373839616263646566",
+    "reason": "tag as text"
+  },
+  {
+    "name": "ring invalid: 65 bytes",
+    "kind": "ring_invalid",
+    "ring": "8485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4",
+    "reason": "65 bytes"
+  },
+  {
+    "name": "ring check: accept",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1700000000,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "result": "accept"
+  },
+  {
+    "name": "ring check: accept at +30 s",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1700000030,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "result": "accept"
+  },
+  {
+    "name": "ring check: accept at -30 s",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1699999970,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "result": "accept"
+  },
+  {
+    "name": "ring check: stale at +31 s",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1700000031,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "result": "stale"
+  },
+  {
+    "name": "ring check: stale at -31 s",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1699999969,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "result": "stale"
+  },
+  {
+    "name": "ring check: own role",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 0,
+    "now": 1700000000,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "result": "wrong_role"
+  },
+  {
+    "name": "ring check: flipped tag bit",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1700000000,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f8",
+    "result": "bad_tag"
+  },
+  {
+    "name": "ring check: tag of the other role's key",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1700000000,
+    "ring": "8401001a6553f10050cbc7adc33b2d002b014502667208f7e3",
+    "result": "bad_tag"
+  },
+  {
+    "name": "ring check: tag from another room",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1700000000,
+    "ring": "8401001a6553f10050e0df0f09642ffdf06f37f294c7256e4e",
+    "result": "bad_tag"
+  },
+  {
+    "name": "ring check: tag for another time",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1700000000,
+    "ring": "8401001a6553f100509fa9330147b8fafcb5bf4c1e4dd76329",
+    "result": "bad_tag"
+  },
+  {
+    "name": "ring check: malformed before stale",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1700001000,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f900",
+    "result": "malformed"
+  },
+  {
+    "name": "ring check: wrong role before stale",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 0,
+    "now": 1700001000,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f9",
+    "result": "wrong_role"
+  },
+  {
+    "name": "ring check: stale before bad tag",
+    "kind": "ring_check",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "receiver_role": 1,
+    "now": 1700000031,
+    "ring": "8401001a6553f1005029831f101a9e813977a0cb20848fa1f8",
+    "result": "stale"
+  },
+  {
+    "name": "epochs of the pk room",
+    "kind": "epoch",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "period": 86400,
+    "epoch_offset": 9013,
+    "epochs": [
+      {
+        "t": 1700000000,
+        "epoch": 19676
+      },
+      {
+        "t": 1700083786,
+        "epoch": 19676
+      },
+      {
+        "t": 1700083787,
+        "epoch": 19677
+      },
+      {
+        "t": 1700083788,
+        "epoch": 19677
+      },
+      {
+        "t": 1700170187,
+        "epoch": 19678
+      },
+      {
+        "t": 0,
+        "epoch": 0
+      }
+    ]
+  },
+  {
+    "name": "rank epoch e",
+    "kind": "rank",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "rank_key": "0c5dbf28e3656c6d9879787587a33f4ab8379cb4635cde50b3fc4c15051b42a2",
+    "epoch": 19676,
+    "pool": [
+      "wss://relay-a.example",
+      "wss://relay-b.example",
+      "wss://relay-c.example:8443",
+      "wss://relay-d.example/nostr",
+      "wss://relay-e.example"
+    ],
+    "scores": [
+      {
+        "address": "wss://relay-a.example",
+        "score": "6f7b26179f6c53cc4af3f655ad2c384aa08386ce4f6b6377fab5a1e0dae4d78a"
+      },
+      {
+        "address": "wss://relay-b.example",
+        "score": "a1a9e44e70c0096b03ab8e8759824b6d6bd67d7e356e896c2d65d0927257c26c"
+      },
+      {
+        "address": "wss://relay-c.example:8443",
+        "score": "f3410fa8ac2701c9d9a3fddd647f233f9be050fb3085cc0e477e1d4041b5d9ea"
+      },
+      {
+        "address": "wss://relay-d.example/nostr",
+        "score": "235ef9aeea8f2b5feca1f8cb77c5a28d6b72d750fa49ed905c70f31e86926b80"
+      },
+      {
+        "address": "wss://relay-e.example",
+        "score": "fc1014e0eb3bce45e1caf030e97c2d681b2a3f611e0e4315e24d8b01be580fa6"
+      }
+    ],
+    "ranked": [
+      "wss://relay-e.example",
+      "wss://relay-c.example:8443",
+      "wss://relay-b.example",
+      "wss://relay-a.example",
+      "wss://relay-d.example/nostr"
+    ]
+  },
+  {
+    "name": "rank epoch e+1",
+    "kind": "rank",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "rank_key": "0c5dbf28e3656c6d9879787587a33f4ab8379cb4635cde50b3fc4c15051b42a2",
+    "epoch": 19677,
+    "pool": [
+      "wss://relay-a.example",
+      "wss://relay-b.example",
+      "wss://relay-c.example:8443",
+      "wss://relay-d.example/nostr",
+      "wss://relay-e.example"
+    ],
+    "scores": [
+      {
+        "address": "wss://relay-a.example",
+        "score": "27a5dbadd6571adb686bbeb04689defb15fbcf759eaa6cb7aeda5c204fbac9d1"
+      },
+      {
+        "address": "wss://relay-b.example",
+        "score": "423e7fb5f528641619152022f86740c475df65fb185d568dbba5d6a3750d4dcc"
+      },
+      {
+        "address": "wss://relay-c.example:8443",
+        "score": "401d096892bf162ef45eeaf5d4cdd9b8879d06bef0652bfd535a8a8d2d9a84b2"
+      },
+      {
+        "address": "wss://relay-d.example/nostr",
+        "score": "2a27268241927bf057115078371d401b572447c482019acd86b3cd347e058ef6"
+      },
+      {
+        "address": "wss://relay-e.example",
+        "score": "00de8cb9f5a9ebc549f88954b33b15e301bb17cdd5673a577661a0b12e573e87"
+      }
+    ],
+    "ranked": [
+      "wss://relay-b.example",
+      "wss://relay-c.example:8443",
+      "wss://relay-d.example/nostr",
+      "wss://relay-a.example",
+      "wss://relay-e.example"
+    ]
+  },
+  {
+    "name": "rank epoch e, one address more",
+    "kind": "rank",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "rank_key": "0c5dbf28e3656c6d9879787587a33f4ab8379cb4635cde50b3fc4c15051b42a2",
+    "epoch": 19676,
+    "pool": [
+      "wss://relay-a.example",
+      "wss://relay-b.example",
+      "wss://relay-c.example:8443",
+      "wss://relay-d.example/nostr",
+      "wss://relay-e.example",
+      "wss://relay-f.example"
+    ],
+    "scores": [
+      {
+        "address": "wss://relay-a.example",
+        "score": "6f7b26179f6c53cc4af3f655ad2c384aa08386ce4f6b6377fab5a1e0dae4d78a"
+      },
+      {
+        "address": "wss://relay-b.example",
+        "score": "a1a9e44e70c0096b03ab8e8759824b6d6bd67d7e356e896c2d65d0927257c26c"
+      },
+      {
+        "address": "wss://relay-c.example:8443",
+        "score": "f3410fa8ac2701c9d9a3fddd647f233f9be050fb3085cc0e477e1d4041b5d9ea"
+      },
+      {
+        "address": "wss://relay-d.example/nostr",
+        "score": "235ef9aeea8f2b5feca1f8cb77c5a28d6b72d750fa49ed905c70f31e86926b80"
+      },
+      {
+        "address": "wss://relay-e.example",
+        "score": "fc1014e0eb3bce45e1caf030e97c2d681b2a3f611e0e4315e24d8b01be580fa6"
+      },
+      {
+        "address": "wss://relay-f.example",
+        "score": "d87c1fc46b7710f8a2937152707e07943be72cce86d2d02cc57e9f2084164b7e"
+      }
+    ],
+    "ranked": [
+      "wss://relay-e.example",
+      "wss://relay-c.example:8443",
+      "wss://relay-f.example",
+      "wss://relay-b.example",
+      "wss://relay-a.example",
+      "wss://relay-d.example/nostr"
+    ]
+  },
+  {
+    "name": "transport seed initiator epoch 19676 wss://relay-a.example",
+    "kind": "transport_seed",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "role": 0,
+    "epoch": 19676,
+    "address": "wss://relay-a.example",
+    "seed": "a56955e04c4cab50fd13f59b8b4645907febe062f174adf9808131132d7ff51c9df4f2761b3d123535c88ed9f4067132"
+  },
+  {
+    "name": "transport seed initiator epoch 19677 wss://relay-a.example",
+    "kind": "transport_seed",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "role": 0,
+    "epoch": 19677,
+    "address": "wss://relay-a.example",
+    "seed": "f56c6ecd9ca0016bb3991f81aec9d21c002f8cec804a954644929d0addd6d1a5608582e494449defcc997772cfde650e"
+  },
+  {
+    "name": "transport seed initiator epoch 19676 wss://relay-d.example/nostr",
+    "kind": "transport_seed",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "role": 0,
+    "epoch": 19676,
+    "address": "wss://relay-d.example/nostr",
+    "seed": "8ebf0091ec4a2f35f9e6186ad15586260d4b59ec1bfc6ce583f3a083a935abb4cc96e5004e2ace75dbb4c876ce246ba4"
+  },
+  {
+    "name": "transport seed responder epoch 19676 wss://relay-a.example",
+    "kind": "transport_seed",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "role": 1,
+    "epoch": 19676,
+    "address": "wss://relay-a.example",
+    "seed": "3669010134ebb431ce93b09068256d6b85e2da9de5f018ffd67b41ef4e8acbf87f999d8ef7e23676011603c906d51402"
+  },
+  {
+    "name": "transport seed responder epoch 19677 wss://relay-a.example",
+    "kind": "transport_seed",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "role": 1,
+    "epoch": 19677,
+    "address": "wss://relay-a.example",
+    "seed": "6c9ecf7c52fb0ff27c3d33cbf35cc9bb24e9bad9cdc949415467dc310d4d0d52ae2b0bdda7b4c3f397cf3cf48e8dacc1"
+  },
+  {
+    "name": "transport seed responder epoch 19676 wss://relay-d.example/nostr",
+    "kind": "transport_seed",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "role": 1,
+    "epoch": 19676,
+    "address": "wss://relay-d.example/nostr",
+    "seed": "e2d4dc2eed4c4afb87bc7c9d329b5706da41cf43c5096c963846edc9d14aa14cfa02eb7472f03c90b81e72ccedc6b0e1"
+  },
+  {
+    "name": "doorbell channel room 0 pk receiver initiator",
+    "kind": "channel",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "receiver_role": 0,
+    "channel_input": "73696767792d646f6f7262656c6c2d7631828262706b58207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b00",
+    "k_channel": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+    "channel_id": "35c7b0f8726e13c77b90a30396a04f0bdee5332e28c2e6046e9c9de0d41064ab",
+    "channel_name": "Ncew-HJuE8d7kKMDlqBPC97lMy4owuYEbpyd4NQQZKs"
+  },
+  {
+    "name": "doorbell channel room 0 pk receiver responder",
+    "kind": "channel",
+    "room": {
+      "scheme": "pk",
+      "room_id": "7776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b"
+    },
+    "receiver_role": 1,
+    "channel_input": "73696767792d646f6f7262656c6c2d7631828262706b58207776e870b93354f2a0b24c23f2a36cc4e80e223218c1b97926fdd018396a2b9b01",
+    "k_channel": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+    "channel_id": "0823dbdc85c1be994e0da306877684181e9df3f2bc93a4e13a52d5587de9646d",
+    "channel_name": "CCPb3IXBvplODaMGh3aEGB6d8_K8k6ThOlLVWH3pZG0"
+  },
+  {
+    "name": "doorbell channel room 1 pk receiver initiator",
+    "kind": "channel",
+    "room": {
+      "scheme": "pk",
+      "room_id": "e0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+    },
+    "receiver_role": 0,
+    "channel_input": "73696767792d646f6f7262656c6c2d7631828262706b5820e0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff00",
+    "k_channel": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+    "channel_id": "6a032d68c405a59c5bd6a5654c40ed8cd3fc0fcc59d14dbf897acdb721752cda",
+    "channel_name": "agMtaMQFpZxb1qVlTEDtjNP8D8xZ0U2_iXrNtyF1LNo"
+  },
+  {
+    "name": "doorbell channel room 1 pk receiver responder",
+    "kind": "channel",
+    "room": {
+      "scheme": "pk",
+      "room_id": "e0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+    },
+    "receiver_role": 1,
+    "channel_input": "73696767792d646f6f7262656c6c2d7631828262706b5820e0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff01",
+    "k_channel": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+    "channel_id": "53950932324a34314511acec570acfb0f5fab99861f0c7af9a3e94ccb1e021dd",
+    "channel_name": "U5UJMjJKNDFFEazsVwrPsPX6uZhh8Mevmj6UzLHgId0"
+  },
+  {
+    "name": "doorbell channel room 2 x-test receiver initiator",
+    "kind": "channel",
+    "room": {
+      "scheme": "x-test",
+      "room_id": "d0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7"
+    },
+    "receiver_role": 0,
+    "channel_input": "73696767792d646f6f7262656c6c2d7631828266782d746573745828d0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f700",
+    "k_channel": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+    "channel_id": "e3350ba7c372284a7b38241657faf9c964867e2120a0962cd575c44f762e4f32",
+    "channel_name": "4zULp8NyKEp7OCQWV_r5yWSGfiEgoJYs1XXET3YuTzI"
+  },
+  {
+    "name": "doorbell channel room 2 x-test receiver responder",
+    "kind": "channel",
+    "room": {
+      "scheme": "x-test",
+      "room_id": "d0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7"
+    },
+    "receiver_role": 1,
+    "channel_input": "73696767792d646f6f7262656c6c2d7631828266782d746573745828d0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f701",
+    "k_channel": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+    "channel_id": "d9ac521a1440eded0e4acd3be925d10a15f6fdbc6c91e59879ed5872ae8c2872",
+    "channel_name": "2axSGhRA7e0OSs076SXRChX2_bxskeWYee1Ycq6MKHI"
+  }
+]

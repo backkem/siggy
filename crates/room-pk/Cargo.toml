@@ -1,0 +1,19 @@
+[package]
+name = "siggy-room-pk"
+description = "The pk room security scheme: self-certifying Ed25519 rooms (specs/room-pk.md)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+siggy-proto = { workspace = true }
+siggy-room = { workspace = true }
+
+[dev-dependencies]
+ed25519-dalek = { workspace = true, features = ["rand_core"] }
+rand_core = { workspace = true, features = ["getrandom"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,6 @@
+# Local secrets for `wrangler dev` (a made-up K_CHANNEL): never committed.
+.dev.vars
+# worker-build output and the local runtime's state.
+/build/
+/.wrangler/
+node_modules/

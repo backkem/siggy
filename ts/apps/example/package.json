@@ -1,0 +1,25 @@
+{
+  "name": "example",
+  "version": "0.1.0",
+  "private": true,
+  "description": "siggy example: a browser-to-browser WebRTC data channel chat signaled through a siggy relay",
+  "license": "MIT OR Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "sdk": "pnpm --filter @siggy/client build",
+    "dev": "pnpm run sdk && vite",
+    "build": "pnpm run sdk && tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "pnpm run sdk && tsc -p tsconfig.json --noEmit && tsc -p tsconfig.e2e.json --noEmit",
+    "test:e2e": "pnpm run sdk && node --test --test-concurrency=1 \"e2e/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@siggy/client": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.6",
+    "playwright-core": "1.63.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.0"
+  }
+}

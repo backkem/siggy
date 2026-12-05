@@ -1,0 +1,15 @@
+[package]
+name = "siggy-room"
+description = "Room security scheme traits (spec §3) and strict Ed25519 verification"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+siggy-proto = { workspace = true }
+ed25519-dalek = { workspace = true }
+
+[lints]
+workspace = true
