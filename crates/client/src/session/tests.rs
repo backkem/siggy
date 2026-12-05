@@ -1453,19 +1453,23 @@ fn on_demand_falls_back_to_the_slowest_schedule_while_the_doorbell_is_down() {
     let mut s = Session::new(room.room.clone(), Role::Responder, &room.secret(), config, T0).unwrap();
     assert!(s.schedule().is_none());
     let down = T0 + 300_000;
-    s.handle(down, Input::FallbackSchedule(Some(6)));
+    // The room is random, so the window may lie ahead or be open already: a Connect counts from
+    // the moment the schedule comes back.
+    let mut connected = s.handle(down, Input::FallbackSchedule(Some(6))).contains(&Output::Connect);
     let schedule = *s.schedule().expect("a schedule while the doorbell is down");
     let w = schedule.next_window(down / 1000);
     assert_eq!((w.level, schedule.max_level()), (6, 6), "the slowest level from the start, without climbing");
     // The doorbell's own level changes do not touch it.
-    s.handle(down + 1, Input::MaxLevel(5));
+    connected |= s.handle(down + 1, Input::MaxLevel(5)).contains(&Output::Connect);
     assert_eq!(s.schedule().unwrap().max_level(), 6);
     // It connects for that window, and not before.
     let start = w.start * 1000;
     if start > down + 1 {
+        assert!(!connected, "no connection before the window");
         assert!(!s.handle(start - 1, Input::Tick).contains(&Output::Connect));
     }
-    assert!(s.handle(start.max(down + 1), Input::Tick).contains(&Output::Connect));
+    connected |= s.handle(start.max(down + 1), Input::Tick).contains(&Output::Connect);
+    assert!(connected, "it connects for that window");
     s.handle(start.max(down + 1) + 100, Input::Subscribed { expires_at: w.end + 60 });
     assert!(s.handle(w.end * 1000, Input::Tick).contains(&Output::CloseRelay));
     // Healthy again: back to waiting on demand.
